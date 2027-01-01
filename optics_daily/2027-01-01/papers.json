@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "2612.49285",
+    "category": "physics.optics",
+    "title": "Electrical and Coherent Optical Control of Dispersive Index Enhancement in Infrared Graphene Nanoellipses",
+    "abstract": "Electrical gating shifts graphene plasmon resonances, while coherent excitation controls the optical response at a given frequency. We investigate orthogonal monolayer graphene nanoellipses on $\\mathrm{SiO}_2$ using three-dimensional finite-difference time-domain (FDTD) simulations and a driven coupled-oscillator framework. For an isolated supported ellipse, tuning the chemical potential from $0.10$ to $0.50~\\mathrm{eV}$ shifts the localized plasmon resonance across $106.8~\\mathrm{THz}$ ($86.0$--$192.9~\\mathrm{THz}$), with $\\lambda_{\\mathrm{LSPR}}\\sqrt{\\mu_c}=1099.4\\pm2.6~\\mathrm{nm\\cdot eV^{1/2}}$. This is more than twice the $48.6~\\mathrm{THz}$ geometric tuning range of a freestanding reference. In the coupled dimer, increasing the control-to-probe amplitude ratio from $1$ to $100$ increases the maximum real part of the hotspot-derived index proxy by $7.14\\times$ over the sampled band, reaching $148.11$ at $2425.5~\\mathrm{nm}$ ($123.6~\\mathrm{THz}$). Phase modulation at a fixed amplitude ratio of $50$ shifts the index-proxy dip by $20.7~\\mathrm{nm}$ ($1.05~\\mathrm{THz}$) while the real hotspot-field trough magnitude varies by only $10.9\\%$. Interference between direct and cross-polarized excitation accounts for the nearly linear field scaling and the changes in spectral weight. We examine the implications of this local response for infrared dispersion control, distinguishing it from material absorption and propagation eigenmodes.",
+    "url": "https://arxiv.org/abs/2612.49285",
+    "authors": [
+      {
+        "name": "Elif Ozturk"
+      },
+      {
+        "name": "Mehmet Emre Tasgin"
+      },
+      {
+        "name": "Ramazan Sahin"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Applied Physics (physics.app-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Elif Ozturk"
+      },
+      {
+        "name": "Mehmet Emre Tasgin"
+      },
+      {
+        "name": "Ramazan Sahin"
+      }
+    ],
+    "summaries": {
+      "en": "The paper uses 3D FDTD simulations and a driven coupled-oscillator model to show that electrically tuning monolayer graphene nanoellipses via chemical-potential shifts and coherently controlling excitation phase and amplitude can strongly enhance and spectrally move infrared localized-plasmon–related dispersion proxies in both isolated and coupled-dimer geometries, separating these effects from absorption and eigenmode propagation.",
+      "zh": "本文通过三维FDTD仿真与受驱耦合振子模型表明，通过调节单层石墨烯纳米椭圆的化学势实现电学共振位移，并通过相干激发的幅度与相位控制来增强且在红外范围内平移与局域等离激元相关的色散表征量，在孤立结构和耦合二聚体中均可实现显著调控，同时将其与材料吸收及本征模传播效应区分开来。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49608",
+    "category": "physics.optics",
+    "title": "ultrafastQ: an open-source library for strong-field and attosecond quantum optics",
+    "abstract": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity. Here we introduce \\uq{}, an open-source Python library that bridges quantum optics, strong-field matter dynamics, emission, and detection within a unified computational framework, with explicit assessments of numerical convergence and model validity. Using bright squeezed vacuum, we show how the interplay between photon fluctuations and nonlinear matter dynamics yields enhanced harmonic bunching, conditional photon statistics, and model-dependent suppression of the harmonic plateau. Remarkably, in two-band calculations for ZnO at one-fifth of the critical-density intensity, the \\fSolShotsBeyond\\% of shots exceeding the critical-density field account for a fraction \\fSolShareNc{} of the above-gap interband yield, revealing how rare fluctuations can dominate observables beyond conventional models' validity. With \\nChecks{} validation checks, including \\fEvIcPass{} independent-code comparisons and \\nEvRD{} checks based on experimental data, \\uq{} establishes a reproducible platform for exploring quantum-driven nonlinear phenomena and guiding a new generation of strong-field and attosecond experiments.",
+    "url": "https://arxiv.org/abs/2612.49608",
+    "authors": [
+      {
+        "name": "Payman Kazemikhah"
+      },
+      {
+        "name": "Ruolun Zhang"
+      },
+      {
+        "name": "Byunghoon Kim"
+      },
+      {
+        "name": "Xiangyu Luo"
+      },
+      {
+        "name": "Zachary Ducorsky"
+      },
+      {
+        "name": "Yu-Peng Zhu"
+      },
+      {
+        "name": "Md. Shafayat Hossain"
+      },
+      {
+        "name": "M. Zahid Hasan"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Strongly Correlated Electrons (cond-mat.str-el); Atomic Physics (physics.atom-ph); Quantum Physics (quant-ph)",
+    "author_count": 8,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Payman Kazemikhah"
+      },
+      {
+        "name": "Ruolun Zhang"
+      },
+      {
+        "name": "Byunghoon Kim"
+      },
+      {
+        "name": "Yu-Peng Zhu"
+      },
+      {
+        "name": "Md. Shafayat Hossain"
+      },
+      {
+        "name": "M. Zahid Hasan"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents ultrafastQ, an open-source Python library that unifies quantum optics with strong-field/attosecond simulations and provides convergence and validity checks, using bright squeezed vacuum to show fluctuation-driven effects like enhanced harmonic bunching and to demonstrate that rare supercritical field shots can dominate observable interband yield in ZnO beyond conventional model validity.",
+      "zh": "本文提出超快开源库 ultrafastQ，将量子光学与强场/阿秒动力学仿真统一到同一计算框架中，并通过收敛性与有效性评估进行验证；作者以亮压缩真空为例展示由光子涨落驱动的增强谐波束缚与条件光子统计，并在 ZnO 的双能带计算中发现超过临界场的罕见超临界拍次可主导可观测的带间产额，从而揭示传统模型适用性之外的效应。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49747",
+    "category": "physics.optics",
+    "title": "Chiral sensing of nanoscale analytes along dielectric waveguides",
+    "abstract": "Detecting minute volumes of chiral molecules is a pressing challenge in biomedicine. Conventional free-space techniques, such as circular dichroism, suffer from limited sensitivity due to single-pass interaction with the sample. Waveguiding can extend optical path length by allowing light to travel through a molecular layer over longer distances, with further amplification achievable by integrating resonators. Here, we quantify both circular dichroism and optical rotation in dielectric waveguides induced by nanoscale chiral analytes as the splitting between the complex effective index of circularly polarized guided modes. Using a mode solver, we compare two configurations of cylindrical dielectric waveguides: a chiral shell, where the analyte uniformly coats the waveguide, and a chiral core, where the analyte is confined to its center. By calculating the chirality-induced effective index splitting, we find that the chiroptical response is maximized for waveguides with a high index and small radius. We explore the role of complex chirality (Pasteur) parameters and identify chirality transfer as cross-coupling terms in the effective index. Chiral coupled-mode theory reproduces the simulation results, elucidating the underlying mechanisms. Finally, we validate our 2D mode-solver approach against full 3D simulations for propagation over finite distances. Our findings provide the foundation for understanding molecule-induced chiroptical effects with guided waves and for realizing more complex photonic integrated circuits for on-chip chiral sensing.",
+    "url": "https://arxiv.org/abs/2612.49747",
+    "authors": [
+      {
+        "name": "Alice De Corte"
+      },
+      {
+        "name": "Tom T. C. Sistermans"
+      },
+      {
+        "name": "Ankit K. Singh"
+      },
+      {
+        "name": "Alberto G. Curto"
+      },
+      {
+        "name": "Bjorn Maes"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Chemical Physics (physics.chem-ph)",
+    "author_count": 5,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "photonic integrated circuit",
+        "photonic integrated circuits",
+        "waveguide",
+        "waveguides"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Alice De Corte"
+      },
+      {
+        "name": "Tom T. C. Sistermans"
+      },
+      {
+        "name": "Ankit K. Singh"
+      },
+      {
+        "name": "Alberto G. Curto"
+      },
+      {
+        "name": "Bjorn Maes"
+      }
+    ],
+    "summaries": {
+      "en": "The paper quantifies how nanoscale chiral analytes induce circular dichroism and optical rotation in dielectric integrated waveguides by analyzing the chirality-driven splitting of effective indices of circularly polarized guided modes, comparing chiral-shell versus chiral-core geometries and showing maximal response for high-index, small-radius waveguides with chirality transfer captured by coupled-mode theory and validated against 3D simulations, thereby enabling on-chip chiral sensing foundations for integrated photonic circuits.",
+      "zh": "该论文通过分析介质集成波导中圆偏振导模的有效折射率分裂，量化纳米尺度手性分析物如何在波导中诱导圆二色性与光学旋光，并比较手性外壳与手性内核两种结构，结果表明高折射率且小半径的波导手性响应最大；同时借助耦合模理论将“手性转移”揭示为有效折射率中的交叉耦合项，并用有限传播距离的三维仿真验证2D模求解方法，为实现片上手性传感及更复杂的光子集成电路奠定基础。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49796",
+    "category": "physics.optics",
+    "title": "From panorama to portrait: sweep-coarse sensing steers comb-refined precision in fast and ambiguity-free frequency measurement",
+    "abstract": "Microwave frequency measurement calls for wide bandwidth, high accuracy, multi-tone operation and rapid response. Frequency-to-time mapping (FTTM) based on stimulated Brillouin scattering can quickly give an unambiguous panorama of the electromagnetic environment, but only with MHz-level accuracy. Frequency-to-frequency mapping (FTFM) based on an optical frequency comb-assisted frequency downconversion can give a kHz-level portrait of each tone, but suffers from comb-order and sideband ambiguities, dead zones, and intermediate-frequency (IF) aliasing. Since the signal frequency locations are unknown, the receiver must capture the whole IF range up to half the comb spacing, even when only a few tones are present. In this work, we propose a novel microwave frequency measurement scheme employing the two complementary methods: the FTTM panorama shows where the signals are, and the panorama-guided FTFM portrait gives their precise frequencies. Exploiting this complementarity, the coarse frequencies from the panorama configure the comb before the fine measurement. The ambiguities, dead zones, and IF aliasing are then avoided in advance, and the receiver only captures narrow windows where signals exist. Wideband, accurate measurement thus needs only a low sampling rate and less data, and all processing runs in real time on a field-programmable gate array. With a receiver having only a 56-MHz instantaneous bandwidth, the system covers a 90-GHz range, verified equivalently with signals up to 45 GHz, with a fine root mean square error of 8 kHz. With a 2-kHz frequency resolution, it resolves two tones 10 kHz apart. A coarse-plus-fine measurement takes about 0.4 ms. For hopping signals, at least 96% of the shots succeed within 1 ms, even when the comb spacing switches automatically. Over-the-air tests at 12-32 GHz further confirm the operation with a real wireless link.",
+    "url": "https://arxiv.org/abs/2612.49796",
+    "authors": [
+      {
+        "name": "Hang Yang"
+      },
+      {
+        "name": "Taixia Shi"
+      },
+      {
+        "name": "Jiachen Chang"
+      },
+      {
+        "name": "Chi Jiang"
+      },
+      {
+        "name": "Yang Chen"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 5,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "frequency comb",
+        "optical",
+        "optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Hang Yang"
+      },
+      {
+        "name": "Taixia Shi"
+      },
+      {
+        "name": "Jiachen Chang"
+      },
+      {
+        "name": "Chi Jiang"
+      },
+      {
+        "name": "Yang Chen"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes a coarse-to-fine microwave frequency measurement scheme that uses stimulated-Brillouin frequency-to-time mapping to obtain an unambiguous wideband panorama and then panorama-guided comb-assisted frequency-to-frequency mapping to produce kHz-level accurate tone “portraits,” thereby preemptively removing comb-order/sideband ambiguities, dead zones, and IF aliasing while enabling real-time FPGA processing, 90-GHz coverage with 8 kHz RMS error, 10-kHz tone separation, ~0.",
+      "zh": "论文提出一种先粗后精的微波频率测量方案：先用受激布里渊频率到时间映射获得无歧义的宽带全景，再利用由全景引导的光学梳辅助频率到频率映射生成具kHz级精度的各频点“肖像”，从而提前消除梳阶/边带歧义、死区和IF混叠，并实现FPGA实时处理；实验表明在仅56 MHz瞬时带宽下可覆盖90 GHz范围、精细RMS误差8 kHz、可分辨相差10 kHz的两音，粗细联合测量约0."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49821",
+    "category": "physics.optics",
+    "title": "Counter-diabatic driving of a guided mode in the presence of a radiation continuum",
+    "abstract": "Counter-diabatic (CD) driving uses an auxiliary control to keep a system in its instantaneous eigenstate when its parameters are changed rapidly. For a bound state that is coupled to a continuum, the exact CD control would have to cancel the transitions to infinitely many states. Here we show that a single control can cancel nearly all of these transitions in a bent optical waveguide. The driving is a change of the waveguide width, which scatters a part of the guided mode into radiation. The control is a change of the curvature, which radiates light with the opposite phase. The cancellation is complete if the amplitudes radiated by the two changes have a constant real ratio for all directions and polarizations. We show that this is the case to a good approximation when the spatial frequency of the width change is below a threshold. The scattered light then has to tunnel through an evanescent region outside the bend, as in the case of bending loss, and this region determines the angular distribution regardless of which of the two changes has scattered the light. Three-dimensional calculations for silicon waveguides show that less than 0.6% of the radiated power remains below the threshold, whereas up to 85% remains above it. As a test, we apply the CD control to a microring with a varying width. The light follows the local mode with a deviation of less than 0.3%, and the quality factor at a fixed optical path increases from $4\\times10^3$ to $1.3\\times10^5$ and is then limited by the bending loss.",
+    "url": "https://arxiv.org/abs/2612.49821",
+    "authors": [
+      {
+        "name": "D.-Y. Ni"
+      },
+      {
+        "name": "S.-Y. Tseng"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "microring",
+        "quality factor",
+        "waveguide",
+        "waveguides"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "D.-Y. Ni"
+      },
+      {
+        "name": "S.-Y. Tseng"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes counter-diabatic control for a guided optical mode in a bent waveguide by using combined width and curvature changes so their radiated fields cancel nearly all continuum transitions, with effectiveness determined by a spatial-frequency threshold and verified by 3D silicon simulations and microring experiments that greatly improve mode tracking and quality factors.",
+      "zh": "本文提出在弯曲光波导中通过宽度改变与曲率改变的组合来实现反相的反对角（CD）控制，从而在连续谱中近乎完全抵消从导波模到辐射态的跃迁，其有效性由宽度变化的空间频率阈值决定，并通过三维硅波导仿真及微环实验验证：光场对局域本征模的偏差小于0."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49825",
+    "category": "physics.optics",
+    "title": "Statistical Organization of Phase-Disordered Spectral States in Optical Fibers",
+    "abstract": "We investigate the relationship between the deterministic formation of phase-disordered spectral states (PDSS) and ensemble spectral coherence in optical fibers. Ensembles of realizations with slightly different initial conditions are characterized through the Shannon entropy and the effective number of coherent modes. The formation of PDSS is preceded by an approximately exponential amplification of the ensemble variability of the normalized spectral phase-correlation length and coincides with the emergence of a high-dimensional modal structure. While broader spectral supports exhibit persistent modal diversity, more restrictive supports reveal a progressive concentration of spectral weight among a few coherent modes, suggesting that weaker spectral components constitute a reservoir of modal diversity. Analysis of the normalized spectral correlation matrix reveals that this heterogeneous statistical organization cannot be attributed solely to the spectral intensity distribution. Frequency-dependent optical attenuation preserves the principal statistical features and can favor the persistence of modal diversity within intermediate spectral supports. These findings demonstrate that statistically complex, high-dimensional ensemble modal structures can emerge through deterministic nonlinear propagation despite strict temporal periodicity.",
+    "url": "https://arxiv.org/abs/2612.49825",
+    "authors": [
+      {
+        "name": "Edward Arevalo"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 1,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Edward Arevalo"
+      }
+    ],
+    "summaries": {
+      "en": "The paper shows that in optical fibers deterministic propagation can generate phase-disordered spectral states with ensemble-level high-dimensional modal organization, characterized by Shannon entropy and effective coherent mode number, where broadband supports retain persistent modal diversity while narrower supports gradually concentrate weight into a few coherent modes acting as a reservoir from weaker components, and where frequency-dependent attenuation preserves these key statistics and can extend modal diversity.",
+      "zh": "论文表明在光纤中，尽管具有严格的时间周期性，确定性的非线性传播仍可生成相位无序光谱态，并借助香农熵与有效相干模数等指标刻画其面向系综的高维模态组织：宽带支持下模态多样性持续存在，而窄带支持下权重逐步向少数相干模集中，弱成分构成模态多样性的“储库”，同时频率相关的光学衰减能够保持主要统计特征并在中等光谱支持范围内有利于模态多样性的持续。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49887",
+    "category": "physics.optics",
+    "title": "Flat optics-enabled miniaturized direct laser writing for sub-200 nm nanofabrication",
+    "abstract": "Direct laser writing (DLW) typically relies on bulky refractive optics and complex laser architectures for sub-wavelength patterning, limiting the miniaturization and portability of high-resolution nanofabrication systems. Alternatively, planar flat optics offer compact, aberration-corrected wavefront control and have the potential to fundamentally replace these complex optical assemblies while preserving high-resolution nanofabrication. Thus far, however, existing flat-optics-enabled laser writing approaches have largely relied on bulky femtosecond laser sources, metalens arrays, or have been restricted to microscale writing fields, limiting their simplicity, scalability, and practical applicability. Here, we demonstrate a metalens-enabled single-photon-based miniaturized DLW platform in which a dielectric metalens (NA 0.707) paired with a 405 nm laser diode yields a compact lithography platform with a total optical footprint of only 9 x 9 cm2, while delivering subwavelength-dimension patterning with feature sizes down to 185 nm and a minimum gap of 192 nm between written structures. The platform also enables the fabrication of high-aspect-ratio structures with aspect ratios up to 1:9, while maintaining uniform patterning over millimeter-scale areas. To demonstrate its versatility, the platform is used to fabricate a diverse range of polymer micro- and nanostructures, including metasurfaces, diffraction gratings, diffractive optical elements, high-aspect-ratio structures, and micro-ring resonator structures with sub-200 nm coupling gaps. Beyond enabling system miniaturization, this work establishes flat optics as a practical optical architecture for subwavelength single-photon laser nanomanufacturing, providing a pathway towards a compact, programmable, and portable fabrication tool for rapid prototyping of micro- and nano-photonic, microfluidic, biosensing, and other structures.",
+    "url": "https://arxiv.org/abs/2612.49887",
+    "authors": [
+      {
+        "name": "Shubham Meena"
+      },
+      {
+        "name": "U Abinash Patro"
+      },
+      {
+        "name": "Sanshrey Keshri"
+      },
+      {
+        "name": "Santanu Mandal"
+      },
+      {
+        "name": "Aravind Yelashetty"
+      },
+      {
+        "name": "Junyeob Song"
+      },
+      {
+        "name": "Wenqi Zhu"
+      },
+      {
+        "name": "Amit Agrawal"
+      },
+      {
+        "name": "Tapajyoti Das Gupta"
+      }
+    ],
+    "subjects": "Optics (physics.optics) ; Applied Physics (physics.app-ph)",
+    "author_count": 9,
+    "topics": [
+      "Integrated Optics",
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "micro-ring",
+        "ring resonator"
+      ],
+      "Quantum Optics & Quantum Computing": [
+        "single-photon"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Shubham Meena"
+      },
+      {
+        "name": "U Abinash Patro"
+      },
+      {
+        "name": "Sanshrey Keshri"
+      },
+      {
+        "name": "Wenqi Zhu"
+      },
+      {
+        "name": "Amit Agrawal"
+      },
+      {
+        "name": "Tapajyoti Das Gupta"
+      }
+    ],
+    "summaries": {
+      "en": "The paper reports a compact metalens-enabled, single-photon-based direct laser writing platform using a 0.",
+      "zh": "本文提出一种集成平面透镜（介电金属透镜）驱动、基于单光子的微型直写平台，结合0."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50174",
+    "category": "physics.optics",
+    "title": "P-SpikeDTA: A Photonic Neuromorphic Spiking Graph Framework for Drug-Target Affinity Prediction",
+    "abstract": "Drug-target affinity (DTA) prediction is a core computational task that accelerates early-stage drug discovery by quantifying binding affinity between small-molecule candidates and target proteins, helping reduce the cost and time of experimental screening. As large-scale virtual screening continues to expand, computational efficiency and energy consumption have become important considerations for DTA model deployment. We propose P-SpikeDTA, a photonic neuromorphic spiking graph framework for DTA prediction, and verify the deployment of an intermediate graph-representation activation layer on a distributed feedback laser with a saturable absorber (DFB-SA). Built on an Enhanced GraphDTA backbone, P-SpikeDTA introduces dual-stream spiking neural network (SNN) modules. On the Davis and KIBA datasets, P-SpikeDTA maintains competitive predictive performance under the single-time-step configuration and retains reliable generalization capability under unseen-entity settings. On selected test subsets, the DFB-SA laser achieves activation accuracies of 100% and 98.34% on intermediate graph representations. The resulting software-hardware co-inference achieves MSE-based affinity prediction results comparable to software-only inference on the selected subsets. The estimated DFB-SA-based activation-stage energy consumption is 242.45 uJ/sample for Davis and 176.08 uJ/sample for KIBA, with a latency of 2.5 us/sample for both datasets. Numerical spike outputs based on the Yamada model fully match expected spike responses. This work provides experimental evidence for the feasibility of integrating photonic nonlinear activation into spiking graph-based DTA prediction, supporting further exploration of photonic neuromorphic computing for drug discovery applications.",
+    "url": "https://arxiv.org/abs/2612.50174",
+    "authors": [
+      {
+        "name": "Shuai Wang"
+      },
+      {
+        "name": "Shuiying Xiang"
+      },
+      {
+        "name": "Yonghang Chen"
+      },
+      {
+        "name": "Xintao Zeng"
+      },
+      {
+        "name": "Yanan Han"
+      },
+      {
+        "name": "Wanting Yu"
+      },
+      {
+        "name": "Guigai Liang"
+      },
+      {
+        "name": "Jiale Deng"
+      },
+      {
+        "name": "Yahui Zhang"
+      },
+      {
+        "name": "Xingxing Guo"
+      },
+      {
+        "name": "Yue Hao"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 11,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "laser",
+        "optics",
+        "photonic"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Shuai Wang"
+      },
+      {
+        "name": "Shuiying Xiang"
+      },
+      {
+        "name": "Yonghang Chen"
+      },
+      {
+        "name": "Yahui Zhang"
+      },
+      {
+        "name": "Xingxing Guo"
+      },
+      {
+        "name": "Yue Hao"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes P-SpikeDTA, a photonic neuromorphic spiking graph framework for drug–target affinity prediction that uses a dual-stream SNN based on an Enhanced GraphDTA backbone and experimentally demonstrates an intermediate activation layer on a DFB-SA laser with high activation accuracy and energy/latency advantages while achieving software-hardware co-inference performance comparable to software-only on selected subsets.",
+      "zh": "本文提出P-SpikeDTA，这是一种用于药物-靶点亲和力预测的光子神经形态脉冲图框架，基于Enhanced GraphDTA引入双流脉冲神经网络模块，并在DFB-SA激光上实验验证其中间激活层，获得高激活准确率以及能耗与时延优势，同时在选定子集上实现与纯软件推理可比的软硬件协同推理性能。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50805",
+    "category": "physics.optics",
+    "title": "Topological charges of spatiotemporal bound states in the continuum",
+    "abstract": "In a periodically driven photonic crystal slab, we investigate the radiation topology of a Floquet resonance that evolves from a symmetry-protected bound state in the continuum. Starting from a symmetry-protected resonance, choosing the spatial modulation profile controls whether sidebands carry common or alternating polarization winding, splits the carrier vortex into chiral half charges, and governs the scaling of carrier and sideband radiative quality factors with modulation amplitude. At fixed spatial symmetry, introducing a second temporal harmonic reduces the combined spatiotemporal symmetry, opening interfering frequency-conversion channels that reorganize sideband polarization singularities. Unified by spatiotemporal selection rules and local far-field expansions, these mechanisms enable dynamic control of polarization topology and out-of-plane leakage across harmonics at fixed geometry.",
+    "url": "https://arxiv.org/abs/2612.50805",
+    "authors": [
+      {
+        "name": "Jiajun Li"
+      },
+      {
+        "name": "Yixin Sha"
+      },
+      {
+        "name": "Ruichuan Zhang"
+      },
+      {
+        "name": "Yi Yang"
+      },
+      {
+        "name": "Shuang Zhang"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 5,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "quality factor"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Jiajun Li"
+      },
+      {
+        "name": "Yixin Sha"
+      },
+      {
+        "name": "Ruichuan Zhang"
+      },
+      {
+        "name": "Yi Yang"
+      },
+      {
+        "name": "Shuang Zhang"
+      }
+    ],
+    "summaries": {
+      "en": "The paper shows how, in a periodically driven photonic crystal slab, a Floquet resonance originating from a symmetry-protected bound state in the continuum can be dynamically restructured by spatial modulation and additional temporal harmonics to control sideband polarization winding, split vortex topological charges, and determine the scaling and reorganization of far-field leakage through spatiotemporal selection rules and far-field expansions.",
+      "zh": "论文研究了在周期驱动的光子晶体薄膜中，源自对称保护的连续体中束缚态（BIC）的 Floquet 共振如何通过空间调制及引入额外时间谐波被动态重构，从而控制旁带偏振绕向、分裂涡旋拓扑电荷，并借助时空选择定则与远场展开来决定辐射泄漏的幅度标度及其在谐波间的重组。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50918",
+    "category": "physics.optics",
+    "title": "Capabilities and limits of AI agents in optical research",
+    "abstract": "Artificial intelligence (AI) is increasingly used to design optical devices, reconstruct images and control experiments. AI agents raise the prospect of a more fundamental change in optical research, from automating individual tasks to conducting scientific investigations autonomously. However, the scope and reliability of such autonomy remain poorly understood. Here we introduce Maxwell's Final Exam, an open-source benchmark that enables, to our knowledge, the first field-wide assessment of the capabilities and limits of AI agents in optical research. We evaluate ten AI agent systems on 40 research problems drawn from published studies across eight major areas of optics, independently verifying each submission. The best-performing agent solves 60% of the problems, including challenging tasks that previously required substantial specialist expertise. Remarkably, it also proposes a new topological photonic-crystal fibre design that reduces simulated confinement loss by a factor of 9.2 without enlarging the cladding. Yet success rates across all agents are nearly three times as high for system configuration and optimization (45.0%) as for physical modelling and prediction (15.7%). Nearly half (47.9%) of submissions meeting their primary optical targets fail independent verification, and changes in operating conditions reverse the relative performance of up to 57% of comparable design pairs. Maxwell's Final Exam provides a quantitative basis for rethinking the division of labour between humans and AI in optics and a common benchmark to guide the development of future scientific AI agents.",
+    "url": "https://arxiv.org/abs/2612.50918",
+    "authors": [
+      {
+        "name": "Wenhao Li"
+      },
+      {
+        "name": "Yuang Pan"
+      },
+      {
+        "name": "Jincheng Mi"
+      },
+      {
+        "name": "Shuxing Yang"
+      },
+      {
+        "name": "Junyao Wu"
+      },
+      {
+        "name": "Hongsheng Chen"
+      },
+      {
+        "name": "Jiaqi Cai"
+      },
+      {
+        "name": "Yihao Yang"
+      }
+    ],
+    "subjects": "Optics (physics.optics)",
+    "author_count": 8,
+    "topics": [
+      "Other Optics"
+    ],
+    "topic_hits": {
+      "Other Optics": [
+        "optical",
+        "optics",
+        "photonic"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Wenhao Li"
+      },
+      {
+        "name": "Yuang Pan"
+      },
+      {
+        "name": "Jincheng Mi"
+      },
+      {
+        "name": "Hongsheng Chen"
+      },
+      {
+        "name": "Jiaqi Cai"
+      },
+      {
+        "name": "Yihao Yang"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces “Maxwell's Final Exam,” an open-source benchmark that evaluates ten AI agent systems on 40 optics research problems, finding that the best agent solves 60% of them and even proposes a fiber design with 9.",
+      "zh": "论文提出“Maxwell's Final Exam”开放基准，对十个光学研究用AI智能体在40个问题上进行评测，发现表现最佳的智能体能解决60%的任务并提出将模拟封闭损耗降低9."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49375",
+    "category": "physics.app-ph",
+    "title": "Noise, precision, and speed in Schottky barrier mapping by ballistic electron emission microscopy",
+    "abstract": "Ballistic electron emission microscopy (BEEM) extends scanning tunneling microscopy (STM) to map subsurface metal--semiconductor Schottky barriers with 1 nm spatial resolution and 10 meV energy precision, resolving how barrier inhomogeneity correlates with defects and disorder. Mapping is slow, however, because each point is a sequential small-current measurement whose signal-to-noise ratio limits both speed and precision. We adapt a commercial ultrahigh-vacuum (UHV) variable-temperature STM for quantitative BEEM and develop a circuit model that identifies noise-mitigation strategies for the measurement circuit. The system reaches a practical noise floor of $5~\\mathrm{fA}/\\mathrm{Hz}^{1/2}$ over a 1.7 kHz equivalent noise bandwidth, close to the transimpedance amplifier (TIA) limit set mainly by the Johnson noise of its 1 G$\\Omega$ feedback resistor. Noise gain from 55 pF of stray and input capacitance, including $\\sim\\!0.2$ m of coaxial wiring into the UHV system, contributes less. In practice, the sample itself, a Schottky diode or a capacitor, usually dominates, through the Johnson noise of its resistance and the TIA noise-gain peaking driven by its capacitance. For Schottky barrier diodes at $T=300$ K, we routinely achieve meV-scale barrier precision at 1 ms per point across hundreds of repeat spectra at a single location, and 11 meV (median) across a 1 $\\mu$m$^2$, $256\\times256$ spectra barrier map acquired in under an hour, which resolves nanoscale barrier inhomogeneity. Our model and noise analysis should aid groups building BEEM hardware to study Schottky barrier inhomogeneity in new semiconductor materials and devices.",
+    "url": "https://arxiv.org/abs/2612.49375",
+    "authors": [
+      {
+        "name": "S. Lilak"
+      },
+      {
+        "name": "D. Mehta"
+      },
+      {
+        "name": "L. Diaz"
+      },
+      {
+        "name": "E. M. Anderson"
+      },
+      {
+        "name": "S. W. Schmucker"
+      },
+      {
+        "name": "K. Saini"
+      },
+      {
+        "name": "C. T. Harris"
+      },
+      {
+        "name": "D. M. Campbell"
+      },
+      {
+        "name": "C. R. Allemang"
+      },
+      {
+        "name": "M. P. Lilly"
+      },
+      {
+        "name": "S. Misra"
+      },
+      {
+        "name": "E. Bussmann"
+      }
+    ],
+    "subjects": "Applied Physics (physics.app-ph)",
+    "author_count": 12,
+    "topics": [
+      "Optical Imaging"
+    ],
+    "topic_hits": {
+      "Optical Imaging": [
+        "microscopy"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "S. Lilak"
+      },
+      {
+        "name": "D. Mehta"
+      },
+      {
+        "name": "L. Diaz"
+      },
+      {
+        "name": "M. P. Lilly"
+      },
+      {
+        "name": "S. Misra"
+      },
+      {
+        "name": "E. Bussmann"
+      }
+    ],
+    "summaries": {
+      "en": "The paper improves ballistic electron emission microscopy for fast, precise Schottky barrier mapping by modeling and mitigating measurement-circuit noise in an adapted UHV variable-temperature STM, achieving a practical 5 fA/Hz^{1/2} noise floor and enabling meV-scale (and 11 meV median) barrier maps with 1 ms per point or a full 256×256 map in under an hour that resolves nanoscale inhomogeneity.",
+      "zh": "论文通过在改造的超高真空变温STM系统中建立测量电路噪声模型并采取抑噪策略，提升了用于肖特基势垒快速且高精度成像的BEEM性能，获得约5 fA/Hz^{1/2}的实际噪声底，并实现1 ms/点的毫电子伏级精度或在不到一小时内完成256×256的全场谱图映射（11 meV中位数），从而分辨纳米尺度的势垒非均匀性。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49166",
+    "category": "quant-ph",
+    "title": "MFAD: model-factory machine sounds for anomaly detection and identification under day-to-day drift",
+    "abstract": "Unsupervised acoustic anomaly detection is usually benchmarked on single machines recorded under conditions that may differ between normal and anomalous data. We present MFAD, a dataset of a model factory line with four devices -- a conveyor, a vacuum evaporator and two spray units -- in a soundproof room, recorded simultaneously by three directional microphones and a four-channel 360-degree microphone. MFAD contains 2730 files (390 takes per channel, 29 GB) covering normal operation, one anomalous device running alone, one anomalous device running with the others, and two simultaneous anomalies (13 pairs), for eight anomaly types, with per-file metadata and recording dates. Comparing normal recordings of the same device made on the same day and five to seven weeks apart, we find that machine tones shift by a median of about 1-4 dB and by up to 11 dB between days, against 0.1-0.8 dB within a day. We therefore provide a benchmark in which normal and anomalous recordings are at most one day apart, together with a drift control of normal recordings made weeks later. With autoregressive features, one-class SVMs reach frame-level ROC-AUCs of 0.74-0.89 on the directional microphones; a quantum fidelity kernel with the standard ZZ feature map is never significantly better than the RBF kernel. Conveyor speed faults are detected on every channel and belt-tension faults on one, but spray-nozzle faults are not, while the same detectors flag 80-95% of the windows of a normal spray-unit recording made five weeks later. Replacing the AR features by MFCCs raises the AUCs to 0.79-0.94 but makes the detectors flag that later-day normal recording on all seven channels, so feature choice trades detection against day sensitivity. For anomalies with all devices running, which were recorded on other days, we give cross-day reference results.",
+    "url": "https://arxiv.org/abs/2612.49166",
+    "authors": [
+      {
+        "name": "Takao Tomono"
+      },
+      {
+        "name": "Kazuya Tsujimura"
+      },
+      {
+        "name": "Hideori Tanaka"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Sound (cs.SD); Data Analysis, Statistics and Probability (physics.data-an)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Takao Tomono"
+      },
+      {
+        "name": "Kazuya Tsujimura"
+      },
+      {
+        "name": "Hideori Tanaka"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces MFAD, a multi-device factory audio anomaly dataset with measured day-to-day drift, and evaluates classical one-class models using autoregressive or MFCC features and a quantum fidelity kernel, finding strong within-day detection for some faults but significant sensitivity trade-offs across days and limited benefit from the quantum kernel versus RBF.",
+      "zh": "论文提出MFAD多设备工厂音频异常检测数据集，并量化了日间漂移后评估了经典单类模型（用自回归或MFCC特征及量子保真度核），结果显示对部分故障的同日检测效果较强，但跨天时会出现显著的特征敏感性权衡，且量子保真核并未优于RBF内核。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49323",
+    "category": "quant-ph",
+    "title": "Constraints on irreversibility-triggered wavefunction collapse from superconducting-qubit experiments",
+    "abstract": "Several proposals tie the definite outcome of a quantum measurement to thermodynamic irreversibility, but, as far as we know, none has been tested quantitatively against data. We make the idea precise as a model with one free constant; the same methods apply to any proposal of this kind. Each record of a superposition gets a weight equal to how well it tells the branches apart times the heat entropy its carrier produced when absorbed; the superposition collapses once the total weight $\\Lambda$ reaches a threshold $\\Lambda_c$, either at once (sharp form) or with a probability that grows with $\\Lambda$ (smooth form). We test the model on IBM superconducting qubits in four ways, three of them pre-registered, and find no collapse. Qubit relaxation and a weak-check Zeno echo, replicated on a second qubit pair, exclude the sharp form below $\\Lambda_c \\approx 26$ on a conservative estimate of the readout entropy (about 180 on a realistic one). A partial-leak quantum eraser with a matched control arm recovers interference as standard quantum mechanics predicts after part of the which-path record has become heat, excluding the smooth form below $\\Lambda_c = 78$ (543 realistic). A second eraser that made up to 20 digitized copies of the record while the interference was still recoverable found no loss either: if every copy that ends as heat counts, $\\Lambda_c > 2 \\times 10^7$. The tests exclude, up to these bounds, an additional collapse caused by irreversible records; they do not distinguish an ordinary collapse when a record is read out from no collapse at all. Under the model's primary counting rule, and for the readout efficiencies we consider, a single qubit readout then triggers collapse at most about 83% of the time, so at this bound the model cannot reliably make such a readout definite. Detectors that absorb higher-energy quanta could carry a much larger weight.",
+    "url": "https://arxiv.org/abs/2612.49323",
+    "authors": [
+      {
+        "name": "Narasimha Murthy Pasupuleti"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 1,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "superconducting qubit"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Narasimha Murthy Pasupuleti"
+      }
+    ],
+    "summaries": {
+      "en": "The paper tests an irreversibility-triggered wavefunction-collapse model—where a superposition collapses once a threshold total “weight” built from which-branch distinguishability times heat entropy is reached—against pre-registered and additional IBM superconducting-qubit experiments and finds no evidence of collapse, thereby excluding sharp-form collapses below about Λc≈26 (or ≈180 realistic) and smooth-form collapses below Λc=78 (≈543 realistic), with much weaker bounds from multi-copy quantum-erasing tests (Λc>2×10^7 if all heat-converted copies count).",
+      "zh": "论文用IBM超导量子比特实验检验一种“不可逆性触发”的波函数塌缩模型：当由“分支可区分度×携带者吸收所产生的热熵”构成的总权重Λ达到阈值Λc时塌缩；结果未发现塌缩证据，从而排除急形式在保守估计Λc≈26以下（真实估计约180）以及平滑形式在Λc=78以下（真实估计约543），而多拷贝量子擦除测试给出更宽松的界限（若所有最终变成热的拷贝都计入则Λc>2×10^7）。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49403",
+    "category": "quant-ph",
+    "title": "iQuantum2: An Integrated Toolkit with Multi-Architecture, Networking and Fault-Tolerance for Next-Generation Quantum Computing",
+    "abstract": "Quantum processing units (QPUs) of different architectures are offered as cloud services, quantum networks link them, error correction protects their workloads and quantum key distribution (QKD) secures links. Each existing simulator covers one part: iQuantum, a CloudSim-based toolkit for quantum clouds, describes every QPU by a few attributes and models neither networks nor failures, while network and error-correction simulators keep separate clocks. We have developed models for multi-architecture QPUs, quantum networking and fault tolerance and integrated them with iQuantum as iQuantum2, which now supports all of CloudSim~7 and its examples. Quantum tasks run on calibration-faithful digital twins of seven commercial QPUs, repeater networks, qubit-level communication and QKD links share the event clock with the cloud, and QPU failures, recovery and surface-code planning act on the same workloads. It also audits every accepted QKD key against what the eavesdropper learned. In three case studies and comparisons with seven tools and theory, iQuantum2 reproduces iQuantum, runs up to 95 times faster once two inherited quadratic list operations are made linear, and computes swapped fidelities exactly where SeQUeNCe errs by up to 0.245. The attribute model departs from the twins' hardware-time estimates by up to 6.7 times, a photon-number-splitting attack hides behind an accepted key, and checkpoints cut wasted QPU time from 2,604 to 0.72 s. Against GHZ states measured on four processors, the twins miss absolute fidelities by $-0.18$ to $+0.61$ and rank IQM Emerald below IBM Nighthawk, the reverse of the hardware, so their results are predictions of calibrated models.",
+    "url": "https://arxiv.org/abs/2612.49403",
+    "authors": [
+      {
+        "name": "Koustav Kumar Mondal"
+      },
+      {
+        "name": "Rajkumar Buyya"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Distributed, Parallel, and Cluster Computing (cs.DC); Emerging Technologies (cs.ET)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum network"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Koustav Kumar Mondal"
+      },
+      {
+        "name": "Rajkumar Buyya"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents iQuantum2, an integrated CloudSim-based toolkit that combines multi-architecture quantum processing unit models, quantum networking, fault tolerance, and QKD with shared event-clock execution and joint workload-level failure recovery, validated through case studies against multiple tools and theory while reproducing iQuantum and improving speed and accuracy.",
+      "zh": "本文提出了iQuantum2，这是一套集成式CloudSim工具箱，将多架构量子处理单元建模、量子网络、容错与QKD整合在一起，并通过共享事件时钟在同一工作负载上联动故障恢复与表面码规划；其在多个案例研究中与多种工具和理论进行对比验证，同时复现了iQuantum并在速度与精度上实现改进。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49408",
+    "category": "quant-ph",
+    "title": "Power law of SU(2) symmetry restoration set by the initial state",
+    "abstract": "Random circuits that conserve total spin restore a broken SU(2) symmetry locally as a power of time. We show that the initial state sets the exponent. Qubits start in clusters in the same entangled state; $l$ is the smallest number of qubits of a cluster whose joint state changes under rotations. Averaged over circuits, qubits perform random walks; a block is asymmetric only if at least $l$ of its qubits started in one cluster. After $t$ layers the asymmetry decays as $t^{-(l-1)d}$ in $d$ dimensions, which gives a quantum Mpemba effect. Data on 48 superconducting qubits agree with exact circuit averages.",
+    "url": "https://arxiv.org/abs/2612.49408",
+    "authors": [
+      {
+        "name": "Miraç Kerem Maden"
+      },
+      {
+        "name": "Fatih Ozaydin"
+      },
+      {
+        "name": "Özgür E. Müstecaplıoğlu"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "superconducting qubit"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Miraç Kerem Maden"
+      },
+      {
+        "name": "Fatih Ozaydin"
+      },
+      {
+        "name": "Özgür E. Müstecaplıoğlu"
+      }
+    ],
+    "summaries": {
+      "en": "The paper shows that SU(2) symmetry breaking in spin-conserving random quantum circuits is restored locally with a power-law in time whose exponent is determined by how the initial entangled clusters transform under rotations, predicting an asymmetry decay t^{-(l-1)d} that matches measurements on 48 superconducting qubits and reveals a quantum Mpemba effect.",
+      "zh": "论文表明，在守恒总自旋的随机量子电路中，局域SU(2)对称性破缺会随时间按幂律恢复，幂指数由初始纠缠簇在旋转下的联合态变化方式决定，推导出非对称性随 t^{-(l-1)d} 衰减的规律，并与48个超导量子比特的实验及电路平均的精确结果一致，体现量子Mpemba效应。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49476",
+    "category": "quant-ph",
+    "title": "Multi-mode QED for x-ray waveguides with multiple layers of Mössbauer nuclei",
+    "abstract": "A waveguide quantum electrodynamics (QED) framework for x-ray waveguides containing multiple layers of Mössbauer nuclei interacting with several guided modes is developed. While previous theoretical descriptions were restricted to a single resonant layer, our approach captures the mesoscopic quantum dynamics of multi-mode waveguides with multiple spatially separated layers. Based on a Green's function ansatz for the field-nucleus interaction, we investigate several waveguide configurations with up to five resonant layers. We show that the distinct spatial field distributions of the guided modes enable selective coupling to individual layers and importantly allow for the formation of a quantum-optical dark state. These results establish a versatile platform for engineering light-matter interactions in multi-layer x-ray waveguides. Beyond the configurations explored here, this approach opens up the opportunity for investigating topological and non-Hermitian phenomena in x-ray quantum photonics.",
+    "url": "https://arxiv.org/abs/2612.49476",
+    "authors": [
+      {
+        "name": "Julien Spitzlay"
+      },
+      {
+        "name": "Hanns Zimmermann"
+      },
+      {
+        "name": "Adriana Pálffy"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Optics (physics.optics)",
+    "author_count": 3,
+    "topics": [
+      "Integrated Optics",
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide",
+        "waveguides"
+      ],
+      "Quantum Optics & Quantum Computing": [
+        "quantum photonics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Julien Spitzlay"
+      },
+      {
+        "name": "Hanns Zimmermann"
+      },
+      {
+        "name": "Adriana Pálffy"
+      }
+    ],
+    "summaries": {
+      "en": "The paper develops a multi-mode waveguide QED theory for x-ray waveguides with multiple spatial layers of Mössbauer nuclei, showing that different guided-mode field profiles enable layer-selective coupling and the formation of a quantum-optical dark state across configurations with up to five resonant layers, providing a platform for engineering light-matter interactions and exploring topological and non-Hermitian effects.",
+      "zh": "本文提出了一个针对含有多层空间分布莫斯巴尔核的多模x射线波导的多模波导QED理论，表明不同导波模的场分布能够实现对各层的选择性耦合，并在最多五个共振层的配置中产生量子光学暗态，从而为光-物质相互作用的工程化以及拓扑与非厄米效应的研究提供平台。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49491",
+    "category": "quant-ph",
+    "title": "Thin-film x-ray nanostructures with multiple resonant layers in resonant beam coupling geometry",
+    "abstract": "The recently demonstrated resonant beam coupling to thin-film nanostructures with embedded layers of Mössbauer nuclei combines grazing-incidence illumination with x-ray waveguide light propagation. We develop a general theoretical formalism to model resonant beam coupling for nanostructures with an arbitrary number of layers of resonant Mössbauer nuclei and of supported waveguide modes. We consider several relevant examples for both symmetric and asymmetric layer structures. For two symmetrically-positioned nuclear layers and several resonant modes, our results show that the resonant nuclear dynamics can be used to switch the outgoing signal between even- and odd-numbered modes. On the example of an asymmetric structure that displays electromagnetically induced transparency we demonstrate that the resonant beam coupling response provides additional information as compared to the grazing incidence reflectivity and provides insight on the mode dynamics. These features can be used to design more complex interaction patterns and achieve improved control of x-ray quanta.",
+    "url": "https://arxiv.org/abs/2612.49491",
+    "authors": [
+      {
+        "name": "Hanns Zimmermann"
+      },
+      {
+        "name": "Adriana Pálffy"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Optics (physics.optics)",
+    "author_count": 2,
+    "topics": [
+      "Integrated Optics"
+    ],
+    "topic_hits": {
+      "Integrated Optics": [
+        "waveguide"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Hanns Zimmermann"
+      },
+      {
+        "name": "Adriana Pálffy"
+      }
+    ],
+    "summaries": {
+      "en": "The paper develops a general theory for resonant beam coupling in thin-film x-ray nanostructures with multiple layers of Mössbauer nuclei and guided waveguide modes, showing mode switching between even/odd numbers in symmetric cases and enhanced diagnostic power (e.",
+      "zh": "本文建立了针对具有多层莫斯堡核与受支持波导模的薄膜x射线纳米结构的共振束耦合通用理论，结果表明在对称结构中可利用核的共振动力学在偶数与奇数模之间切换，而在展示电磁诱导透明的非对称结构中，共振束耦合响应相较掠入射反射率提供了更多信息并揭示模态动力学，从而实现对x射线量子的更好控制。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49501",
+    "category": "quant-ph",
+    "title": "Reducing master-clock phase-noise infidelity in quantum processors with a room-temperature sapphire oscillator",
+    "abstract": "The phase noise of the master clock, which sets the time base for all control signals, directly induces qubit dephasing and degrades gate fidelity in quantum processors. In this paper, we use the filter-function formalism to quantify master-clock-induced process infidelities across microwave-controlled qubit platforms. By combining single-sideband phase-noise spectra at a $10~\\mathrm{GHz}$ carrier with first-order longitudinal filter functions for five standard control protocols, we evaluate a room-temperature sapphire-loaded cavity oscillator (SLCO) in both free-running and interferometrically stabilized configurations against a commercial synthesizer. While commercial synthesizers are limited by broad phase-locked-loop noise pedestals at microsecond and millisecond timescales, the room-temperature SLCO achieves a $-163~\\mathrm{dBc/Hz}$ broadband white phase-noise floor and suppresses close-to-carrier $1/f^3$ fluctuations by over $20~\\mathrm{dB}$ under interferometric stabilization. As a result, the SLCO reduces single-qubit gate infidelities by two to four orders of magnitude, maintaining errors at the $10^{-9}$-$10^{-7}$ level from $50~\\mathrm{ns}$ superconducting gates to $100~\\mathrm{ms}$ atomic sequences. This performance effectively removes master-clock phase noise from the qubit error budget without requiring cryogenic oscillator infrastructure.",
+    "url": "https://arxiv.org/abs/2612.49501",
+    "authors": [
+      {
+        "name": "P.S. Borisov"
+      },
+      {
+        "name": "A.R. Safin"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Other Condensed Matter (cond-mat.other)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "gate fidelity"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "P.S. Borisov"
+      },
+      {
+        "name": "A.R. Safin"
+      }
+    ],
+    "summaries": {
+      "en": "The paper uses filter-function analysis to show that a room-temperature sapphire-loaded cavity oscillator (SLCO), especially when interferometrically stabilized, strongly suppresses master-clock phase noise, reducing qubit gate process infidelities by 2–4 orders of magnitude across superconducting and atomic control sequences without cryogenic hardware.",
+      "zh": "论文采用滤波函数方法表明，室温硅酸盐负载腔振荡器（SLCO）尤其在干涉稳定后能显著抑制主时钟相位噪声，从而在超导与原子控制序列中将量子门过程失真降低2–4个数量级，并且无需低温振荡器基础设施。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49591",
+    "category": "quant-ph",
+    "title": "Photonic Quantum Computing: Architectures, Error Correction and Applications",
+    "abstract": "Photons interact weakly with their environment, making them attractive carriers of quantum information. This chapter begins by explaining how quantum information is encoded in optical modes and manipulated using optical elements. The weak interactions of photons, however, are a double-edged sword: while weak coupling to the environment helps preserve quantum information, weak interactions between photons make deterministic entangling gates difficult to implement. We examine how different architectures for photonic quantum computing address this challenge. Even without a universal quantum computer, photonic systems can be used to investigate quantum computational advantage through boson sampling and Gaussian boson sampling. Beyond such demonstrations, we examine which problems can benefit from quantum computation and which are particularly suited to photonic hardware, with examples from molecular vibrational spectroscopy, quantum dynamics, and variational quantum chemistry. We then examine the sources of error in photonic processors and discuss how quantum error mitigation and correction can address them. Finally, we assess the remaining obstacles to large-scale, fault-tolerant photonic quantum computing and discuss prospects for overcoming them. We also briefly discuss the potential role of artificial intelligence and machine learning in addressing some of the remaining challenges in photonic quantum computing.",
+    "url": "https://arxiv.org/abs/2612.49591",
+    "authors": [
+      {
+        "name": "Songbo Xie"
+      },
+      {
+        "name": "Hrushikesh Pramod Patil"
+      },
+      {
+        "name": "Sabre Kais"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing",
+      "Optical Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "entangling gate"
+      ],
+      "Optical Computing": [
+        "photonic processor",
+        "photonic processors"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Songbo Xie"
+      },
+      {
+        "name": "Hrushikesh Pramod Patil"
+      },
+      {
+        "name": "Sabre Kais"
+      }
+    ],
+    "summaries": {
+      "en": "The chapter surveys photonic quantum computing architectures, explaining how optical encodings enable gate operations despite weak photon interactions that complicate deterministic entangling gates, then covers applications and quantum-advantage schemes like (Gaussian) boson sampling, analyzes error sources with mitigation and correction approaches, and concludes by assessing remaining barriers to scalable fault-tolerant operation and prospects including AI/ML support.",
+      "zh": "该章节综述光子量子计算架构，阐明如何在光学模态中编码与操控量子信息以实现门操作，但由于光子相互作用很弱从而难以构建确定性的纠缠门，随后讨论应用及以（高斯）玻色采样为代表的量子优势验证，分析处理器误差来源并给出误差缓解与纠错思路，最后评估迈向可扩展容错光子量子计算的仍有障碍及包括人工智能/机器学习在内的前景。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49666",
+    "category": "quant-ph",
+    "title": "Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations",
+    "abstract": "For any positive integer $n$, quantum encrypted cloning maps an unknown quantum state into $2n$ shares arranged in $n$ copy-key pairs. The $n$ key subsystems form a single-use decryption key that allows recovery of the state from any one encrypted copy. A subset is authorized if it contains at least one complete pair and at least one share from every other pair. Ideally, every authorized subset recovers the input state exactly, whereas every other subset reveals no information about the input state. For a single-qubit input, the Yamaguchi-Kempf (YK) protocol [Phys. Rev. Lett. 136, 010801 (2026)] uses single-qubit shares and achieves exact recovery and zero information leakage for even $n$. However, Gianini et al. [ arXiv:2604.10155 ] showed that certain unauthorized subsets leak partial information for odd $n$. Whether single-qubit shares suffice for odd $n$ remains open. In this paper, we prove that for every odd $n$, no protocol using single-qubit subsystems achieves exact recovery and zero information leakage for a single-qubit input state. We then construct a three-level (qutrit) protocol that achieves both properties for every $n \\geq 1$. Together with the even-$n$ YK protocol, these results show that the minimum share dimension for a single-qubit input state is two for even $n$ and three for odd $n$. For qubit-based hardware, we also construct a stabilizer-code protocol with two-qubit subsystems that achieves exact recovery and zero information leakage for any two-qubit input state (and hence any single-qubit input state) for every $n \\geq 1$. The circuits of this stabilizer-code protocol use only controlled-$X$ gates, with linear gate complexity and logarithmic depth. In noisy simulations at $n = 50$ and two-qubit gate error rate $0.002$, our logarithmic-depth circuit attains entanglement fidelity $0.6016$ versus $0.4254$ for a two-copy YK baseline.",
+    "url": "https://arxiv.org/abs/2612.49666",
+    "authors": [
+      {
+        "name": "Yingxian Hui"
+      },
+      {
+        "name": "Yuwen Huang"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Information Theory (cs.IT)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "two-qubit gate"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Yingxian Hui"
+      },
+      {
+        "name": "Yuwen Huang"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proves that for odd n no quantum encrypted cloning scheme using single-qubit shares can simultaneously provide exact recovery with zero information leakage for a single-qubit input, and it builds a qutrit-based protocol that achieves these guarantees for all n and provides stabilizer-code circuits with two-qubit subsystems achieving the same for any two-qubit input, showing that the minimum share dimension is 2 for even n and 3 for odd n and demonstrating improved noisy performance in simulation.",
+      "zh": "该论文证明对所有奇数 n，任何使用单比特子系统的量子加密克隆方案都无法在单比特输入态上同时实现精确恢复与零信息泄露，并构造了适用于所有 n 的基于 qutrit 的协议来同时满足这两性质，同时给出一种基于稳定子码的两比特子系统方案，对任意两比特输入态均可在所有 n 下实现精确恢复与零信息泄露，因而单比特输入所需的最小份额维度在偶数 n 为 2、奇数 n 为 3，且在含噪模拟（n=50、两比特门错误率 0."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49753",
+    "category": "quant-ph",
+    "title": "Nuclear spin concentration inference with NV centers using deep learning",
+    "abstract": "Characterizing nuclear spin environments in solid-state systems is challenging because of the random positions of isotopes and impurities, crystal disorder, and many-body interactions in the spin bath. Near the nitrogen-vacancy (NV) center in diamond, interacting spin baths give rise to complex dynamics that are difficult to capture analytically. Here, we develop a deep-learning approach to infer the $^{13}$C concentration in diamond from single NV Hahn-echo signals, simulated with a disjoint-cluster approach including NV--$^{13}$C hyperfine and $^{13}$C-$^{13}$C dipolar interactions. With added measurement noise, a neural network achieves 79.3\\% accuracy for five concentrations between 1.1\\% and 5.0\\%, compared with 63.9\\% for envelope fitting with a power-law calibration and 70.4\\% for an optimal maximum-likelihood classifier based on the coherence time $T_2$. With a tighter concentration spacing, between 0.5\\% and 5.0\\%, the corresponding accuracies are 57.2\\%, 41.9\\%, and 46.9\\%. Overall, the network outperforms these approaches by 15--22 and 9--17 percentage points, respectively, with and without this noise. These results demonstrate the potential of deep learning to extract information from complex spin bath dynamics beyond what $T_2$-based approaches can achieve.",
+    "url": "https://arxiv.org/abs/2612.49753",
+    "authors": [
+      {
+        "name": "Ariel Smooha"
+      },
+      {
+        "name": "Jitender Kumar"
+      },
+      {
+        "name": "Amit Finkler"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Atomic Physics (physics.atom-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "nv center"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Ariel Smooha"
+      },
+      {
+        "name": "Jitender Kumar"
+      },
+      {
+        "name": "Amit Finkler"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents a deep-learning method that infers the ^13C concentration in diamond from single-NV Hahn-echo signals simulated with disjoint-cluster spin-bath dynamics, achieving substantially higher classification accuracy than envelope-fitting and maximum-likelihood T2-based approaches under noisy conditions.",
+      "zh": "该论文提出一种深度学习方法，通过单个NV的Hahn回波信号并结合用不相交簇模型模拟的自旋浴动力学来推断金刚石中的^13C浓度，在加入噪声的情况下相较于基于包络拟合与以T2为核心的极大似然分类方法取得了更高的分类准确率。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49829",
+    "category": "quant-ph",
+    "title": "Entanglement-assisted conditional non-Hermitian sensing with trapped ions",
+    "abstract": "Quantum metrology explores the ultimate precision limits allowed by quantum mechanics, enabling next-generation sensing technologies. Quantum entanglement and non-Hermitian dynamics, particularly near exceptional points, have emerged as two powerful but distinct paradigms for advancing quantum metrology. However, whether entanglement can further enhance the dissipation-enabled sensitivity of non-Hermitian systems has remained experimentally unexplored due to its fragility under dissipation. Here, we experimentally demonstrate that entanglement can provide an additional advantage in the conditional quantum Fisher information of a non-Hermitian sensor. Using a trapped-ion platform, we implement non-Hermitian quantum sensing in a minimal entanglement system, i.e., a two-qubit system, enabling a direct comparison between separable and entangled initial states under identical local non-Hermitian evolutions. We show that entanglement enhances the quantum Fisher information relative to an optimized pure-product benchmark within specific interrogation-time windows. This enhancement, observed for both multiplicative and non-multiplicative Hamiltonian parameters, indicates that entanglement is compatible with non-Hermitian sensing and can further improve its conditional sensitivity. We further attribute this enhancement to nonlocal correlations that contribute an inter-qubit covariance term to the parameter-generator variance under non-Hermitian dynamics. The operational metrological gain per initial preparation additionally depends on the survival probability associated with postselection. Our work establishes a framework where quantum correlations and non-Hermitian dynamics can be jointly exploited for enhanced quantum sensing.",
+    "url": "https://arxiv.org/abs/2612.49829",
+    "authors": [
+      {
+        "name": "B. Wang"
+      },
+      {
+        "name": "W.-F. Yuan"
+      },
+      {
+        "name": "G.-Y. Ding"
+      },
+      {
+        "name": "W.-Q. Ding"
+      },
+      {
+        "name": "H.-J. Du"
+      },
+      {
+        "name": "J.-C. Li"
+      },
+      {
+        "name": "F. Zhou"
+      },
+      {
+        "name": "J.-Q. Zhang"
+      },
+      {
+        "name": "T.-P. Xiong"
+      },
+      {
+        "name": "M. Feng"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 10,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "trapped ion",
+        "trapped ions"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "B. Wang"
+      },
+      {
+        "name": "W.-F. Yuan"
+      },
+      {
+        "name": "G.-Y. Ding"
+      },
+      {
+        "name": "J.-Q. Zhang"
+      },
+      {
+        "name": "T.-P. Xiong"
+      },
+      {
+        "name": "M. Feng"
+      }
+    ],
+    "summaries": {
+      "en": "The paper experimentally demonstrates with trapped ions that, in a two-qubit minimal setup, entanglement can enhance the conditional quantum Fisher information—and thus dissipation-enabled non-Hermitian sensing sensitivity—over an optimized separable benchmark within certain interrogation-time windows for both multiplicative and non-multiplicative parameters, explained by nonlocal correlations adding an inter-qubit covariance term while the net metrological gain also depends on postselection survival probability.",
+      "zh": "该论文在困陷离子平台上实验表明：在一个最小的两比特体系中，在相同的局域非厄米演化下，纠缠能在特定探测时间窗口内相对优化的可分基准提升条件量子费舍尔信息，从而增强耗散辅助的非厄米传感灵敏度，并且该提升同时出现在乘法与非乘法参数情形；其机理归因于非局域相关在非厄米动力学下向参数生成器方差贡献了比特间协方差项，而实际获得的计量学增益还取决于后选择的存活概率。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.49906",
+    "category": "quant-ph",
+    "title": "Look before you SWAP",
+    "abstract": "Quantum algorithms are typically designed under the assumption of all-to-all qubit connectivity, whereas quantum processing units (QPUs) built on superconducting and spin qubits offer only limited qubit connectivity. As a result, running a two-qubit gate between non-adjacent qubits requires SWAP gates. These extra SWAP gates raise the gate count and circuit depth, degrading circuit fidelity. This is called the qubit-routing problem and is known to be NP-hard. In this paper, we introduce MINIONs, a classical qubit-routing compiler built around breaking a circuit into smaller, self-contained units and optimising at that level through recursive circuit splitting. MINIONs takes calibration error into account among physical couplers on QPUs and is aware of commuting gates. Across public benchmark suites and application circuits including Hamiltonian simulation, block encoding, quantum singular value transformation, the quantum approximate optimisation algorithm (QAOA), and quantum arithmetic subroutines, MINIONs achieves on average about $40\\%$ lower SWAP count, about $35\\%$ lower estimated error on IBM QPUs, and about $30\\%$ lower circuit depth than Qiskit's default router SABRE (the strongest baseline overall in our testing), with even wider gains over TKET and MQT QMAP. MINIONs is open-source and available as a drop-in Qiskit add-on package (\\texttt{qiskit-add-swap}).",
+    "url": "https://arxiv.org/abs/2612.49906",
+    "authors": [
+      {
+        "name": "Mayank Goel"
+      },
+      {
+        "name": "Maaz Khan"
+      },
+      {
+        "name": "Subhadip Mitra"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv",
+        "spin qubit",
+        "two-qubit gate"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Mayank Goel"
+      },
+      {
+        "name": "Maaz Khan"
+      },
+      {
+        "name": "Subhadip Mitra"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents MINIONs, an open-source classical qubit-routing compiler that recursively splits and optimizes quantum circuits while accounting for hardware calibration errors and commuting gates, reducing SWAP count, estimated error, and depth on IBM superconducting QPUs compared with Qiskit’s SABRE and other routers across multiple quantum applications.",
+      "zh": "该论文提出MINIONs，一种开源的经典量子比特路由编译器，通过递归电路分割并结合硬件耦合标定误差与可交换门进行优化，在IBM超导量子处理器上相较于Qiskit的SABRE及其他路由器可显著降低SWAP数量、估计误差和电路深度，并在多种量子应用基准中验证其效果。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50028",
+    "category": "quant-ph",
+    "title": "Boson sampling: From theory to postclassical computation",
+    "abstract": "Quantum sampling algorithms provide a rigorous framework for demonstrating computational capabilities beyond the reach of classical systems. Boson sampling, a prominent nonuniversal model for noisy intermediate-scale quantum hardware, has transitioned from theoretical proposals to physical implementation. Since the realization of multiphoton interference in the Jiuzhang experiments at scales that are intractable for exact classical simulation, Gaussian boson sampling has emerged as a primary photonic architecture for achieving quantum computational advantage. This hardware progress drives parallel advances in classical approximation algorithms, raising the threshold for genuine quantum advantage. This review presents a comprehensive examination of boson sampling, tracing its development from early complexity-theoretic foundations to recent experimental demonstrations. Efforts toward practical applications are assessed, and the physical pathways for scaling these specialized devices into universal, fault-tolerant photonic quantum computers are outlined.",
+    "url": "https://arxiv.org/abs/2612.50028",
+    "authors": [
+      {
+        "name": "Zu-En Su"
+      },
+      {
+        "name": "Yu-Hao Deng"
+      },
+      {
+        "name": "Chao Chen"
+      },
+      {
+        "name": "Hua-Liang Liu"
+      },
+      {
+        "name": "Jian Qin"
+      },
+      {
+        "name": "Peter P. Rohde"
+      },
+      {
+        "name": "Sven Höfling"
+      },
+      {
+        "name": "Hui Wang"
+      },
+      {
+        "name": "Ming-Cheng Chen"
+      },
+      {
+        "name": "Han-Sen Zhong"
+      },
+      {
+        "name": "Chao-Yang Lu"
+      },
+      {
+        "name": "Jian-Wei Pan"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 12,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Zu-En Su"
+      },
+      {
+        "name": "Yu-Hao Deng"
+      },
+      {
+        "name": "Chao Chen"
+      },
+      {
+        "name": "Han-Sen Zhong"
+      },
+      {
+        "name": "Chao-Yang Lu"
+      },
+      {
+        "name": "Jian-Wei Pan"
+      }
+    ],
+    "summaries": {
+      "en": "The paper reviews the development of boson sampling from early complexity-theoretic theory to Jiuzhang-era multiphoton experiments, highlighting Gaussian boson sampling as a leading photonic route to postclassical quantum advantage and discussing advances in classical approximation, practical goals, and scaling toward universal fault-tolerant photonic quantum computers.",
+      "zh": "本文回顾了玻色采样从早期复杂性理论到“九章”多光子实验的演进历程，指出高斯玻色采样作为实现后经典量子优势的领先光子路径，并讨论了经典逼近算法的进展、面向实际应用的努力以及向通用容错光子量子计算机扩展的物理路线。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50155",
+    "category": "quant-ph",
+    "title": "Superdiffusive transport in coherent asymmetric exclusion",
+    "abstract": "We study an infinite chain with asymmetric exclusion jumps, coherent nearest-neighbour hopping and a translation-invariant finite-range diagonal interaction. For every fixed real hopping strength and every Bernoulli density strictly between zero and one, we prove that the centered second moment of the stationary density response grows as $\\Theta(t^{4/3})$. The same two-sided bound holds for the squared norm of the integrated projected current. Consequently the finite-time spin transport coefficient of Ampelogiannis and Doyon grows as $\\Theta(t^{1/3})$. We compare the quantum and classical resolvent forms on diagonal observables uniformly in the volume. A dissipation estimate controls the coherent part of the current. An argument for contraction semigroups then converts the low-frequency estimate into bounds at every sufficiently large time. The results concern second moments and integrated currents, leaving the limiting density profile open.",
+    "url": "https://arxiv.org/abs/2612.50155",
+    "authors": [
+      {
+        "name": "Bodhayan Roy"
+      },
+      {
+        "name": "Rohit Sarma Sarkar"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Bodhayan Roy"
+      },
+      {
+        "name": "Rohit Sarma Sarkar"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proves that in an infinite quantum asymmetric exclusion model with coherent hopping and translation-invariant finite-range diagonal interactions, the centered second moment of the stationary density response grows as Θ(t^{4/3}), implying that the finite-time spin transport coefficient scales as Θ(t^{1/3}) via resolvent and dissipation-controlled current estimates.",
+      "zh": "本文在具有相干最近邻跳跃与平移不变有限程对角相互作用的无限量子非对称排斥模型中证明，平稳密度响应的中心化二阶矩随时间按Θ(t^{4/3})增长，从而借助解析度形式与耗散控制的电流估计得到有限时自旋输运系数按Θ(t^{1/3})标度增长，文中对体积一致的对角观测进行比较并指出极限密度轮廓仍未解决。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50157",
+    "category": "quant-ph",
+    "title": "Stellar Rank of Generalized Bosons: Inverse Classification and Rigidity",
+    "abstract": "We study the stellar rank of generalized bosons with occupation-dependent local commutation relations. For standard bosons, all coherent states have zero stellar rank, whereas for photon pairs the annihilation eigenstates have infinite stellar rank at any nonzero amplitude. We consider positive single-mode Fock ladders for which the normalization series is entire. Among ladders of finite growth order, we determine which ones give rise to coherent states of a prescribed finite rank. For any nonzero amplitude, the coherent rank is given by the number of zeros of the normalization function. For these ladders, the rank is finite if and only if this function takes the form $P e^Q$, where $P$ and $Q$ are polynomials and the degree of $P$ gives the rank. Starting from the two polynomials, we derive a recurrence relation for the Taylor coefficients and reconstruct the unique positive ladder whenever the constant term is one and all the coefficients are strictly positive. At growth order two, this condition reduces to the positivity of a polynomial on the nonnegative integers. For entire normalization functions of arbitrary growth order, the great Picard theorem implies that at most one ladder with a prescribed tail can have finite coherent rank. In particular, an arbitrarily small change in a single weight can increase the rank from zero to infinity. We calculate the trace distance between the two states in a common number basis, with each rank evaluated in its own representation. We also derive conditions for division by stellar zeros and for the closure of rank strata, and apply our results to power-law, parabose and $q$-deformed oscillators.",
+    "url": "https://arxiv.org/abs/2612.50157",
+    "authors": [
+      {
+        "name": "En-Jui Kuo"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Mathematical Physics (math-ph)",
+    "author_count": 1,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "photon pair",
+        "photon pairs"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "En-Jui Kuo"
+      }
+    ],
+    "summaries": {
+      "en": "The paper analyzes the stellar rank of generalized bosons with occupation-dependent commutation relations, showing how the coherent rank of states is determined by zeros and the form of the normalization function, proving finiteness criteria for finite-order ladders, uniqueness/rigidity results for entire normalization functions (via Picard’s theorem), and evaluating stability effects using trace distance along with applications to power-law, parabose, and q-deformed oscillators.",
+      "zh": "本文研究具有占据数依赖交换关系的广义玻色子的“恒星等级”，表明相干态的相干等级由归一化函数的零点及其形式所决定，给出有限阶阶梯下等级有限的判据，并借助（大皮卡定理）证明全纯归一化函数情况下的唯一性与刚性结果，同时用共同数基底计算迹距离、讨论稳定性与等级分层的闭合/可除条件，并将结论应用于幂律、抛玻色（parabose）以及q-变形振子。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50192",
+    "category": "quant-ph",
+    "title": "No-go theorem in phase estimation- An approach based on mode correlations and quantum coherence",
+    "abstract": "In this work, we study the no-go theorem established by Takeoka et al. [Phys Rev A 96, 052118 (2017)] from a quantum optics perspective, using (i) mode correlations and (ii) second-order optical coherence functions which are regarded as physical resources in optical quantum metrology. We demonstrate that for a general pure single-mode quantum state as one of inputs, with the other as vacuum in an unbalanced Mach-Zehnder interferometer, the phase sensitivity does not surpass the shot noise limit (SNL). Our approach explicitly demonstrates that the phase sensitivity is independent of photon statistics of the input state, modal entanglement of the probe state, and intermode and intramode quantum coherence functions, thereby restricting the phase sensitivity to SNL. Furthermore, we compute the phase sensitivity using error propagation formula for two-mode and single- mode intensity measurements schemes and show that although phase sensitivity here depends on the photon statistics of the input state, no input state can improve phase sensitivity better than the SNL. We also address the phase sensitivity in the case of phase shift present in only one arm of the interferometer, referred to as the single-parameter phase estimation. For this case, our method allows us to identify the resources in input state to beat SNL.",
+    "url": "https://arxiv.org/abs/2612.50192",
+    "authors": [
+      {
+        "name": "Ajay S."
+      },
+      {
+        "name": "Prabhu Tej J"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum optics"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Ajay S."
+      },
+      {
+        "name": "Prabhu Tej J"
+      }
+    ],
+    "summaries": {
+      "en": "From a quantum-optics viewpoint, the paper re-derives Takeoka et al.",
+      "zh": "论文从量子光学角度重新阐释了Takeoka等人的无可达定理：在不平衡马赫-曾德尔干涉仪中以纯单模量子态作为一输入、另一端为真空时，不管输入光子的统计特性、模间纠缠或一阶/二阶相干等资源如何，测相精度都无法优于散粒噪声极限（SNL），但当相移仅存在于其中一臂这一单参数估计情形下，方法可识别出能超越SNL的输入态资源。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50285",
+    "category": "quant-ph",
+    "title": "Causal-Switch Quantum Automata and an Exact Parity Law",
+    "abstract": "A stream of pairs of unknown quantum gates encodes a binary word. A commuting pair represents zero and an anticommuting pair represents one. Each gate can be used once. A causal-switch quantum automaton reads one pair at a time and stores the parity of the labels exactly on a single control qubit. How well can a circuit with arbitrary quantum memory do when its choice of the next gate is classical? If its best guaranteed success on one pair is $p^*$, its optimal worst-case success on the parity of $m$ pairs is $[1+(2p^*-1)^m]/2$. The result holds even when calls to different pairs are interleaved adaptively. We prove a general version for labelled blocks of finitely many channels without shared internal memory, allowing all combinations of block inputs. We then characterize the languages recognized with fixed memory. General quantum updates give exactly the regular languages at a uniform positive margin. With unitary updates and no further access to the probe, the two letters must act by permutations of the minimal automaton, and reading one then undoing zero must square to the identity. These conditions suffice for zero error. For a family of word problems on regular polygons with a prime number $p$ of vertices, the required quantum dimension is $\\Theta(\\log p)$ at any fixed error tolerance strictly between zero and one half, even with resets. For switches with more than two gates we give a spectral criterion for exact recognition of group word problems.",
+    "url": "https://arxiv.org/abs/2612.50285",
+    "authors": [
+      {
+        "name": "Carlo Comin"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Formal Languages and Automata Theory (cs.FL)",
+    "author_count": 1,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum gate",
+        "quantum gates",
+        "quantum memory"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Carlo Comin"
+      }
+    ],
+    "summaries": {
+      "en": "The paper studies causal-switch quantum automata that read pairs of one-time quantum gates to store exactly the parity on a single control qubit and derives optimal worst-case success bounds and exact parity/causal-switch language characterizations under various memory and update models, including results relating achievable quantum dimensions to regular polygon group word problems and spectral criteria for multi-gate switches.",
+      "zh": "本文研究因果切换量子自动机：逐次读取成对且每个门只用一次的未知量子门，将其精确编码到单个控制量子比特上的奇偶性，并给出在不同记忆与更新模型下的最优最坏情形成功界及奇偶性/因果切换语言刻画，随后还将其与正多边形上基于群词问题所需量子维数（在任意固定误差容忍度介于0与1/2之间时为Θ(log p)）以及多门切换的谱判据相联系。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50287",
+    "category": "quant-ph",
+    "title": "Hidden Chirality of Quantum Light",
+    "abstract": "We introduce a form of bright quantum light possessing handedness without helicity. Such light fields carry a hidden symmetry degree of freedom, where chirality is exclusively encoded in the correlations between field fluctuations. We achieve this by making chirality a property of the quantum state itself, which separates it from the conventional theory of synthetic chiral light and imprints the handedness directly in correlations that exceed classical bounds, rather than in the classical electromagnetic waveform. Remarkably, such a field is achiral in its mean field, first-order polarization and photon helicity while a quantum optical pair-chirality pseudoscalar witnesses its hidden handedness. For a canonical set of states we show that the underlying mechanism is a reference-free coherence between mirror-related quantum optical processes. These results establish the new property of hidden quantum chirality of light, carried by field correlations, and provide a route to encode information in the symmetry structure of continuous variable states.",
+    "url": "https://arxiv.org/abs/2612.50287",
+    "authors": [
+      {
+        "name": "Philipp Stammer"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Optics (physics.optics)",
+    "author_count": 1,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum optical",
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Philipp Stammer"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces “hidden chirality” in bright quantum light, where handedness is encoded not in helicity or the mean electromagnetic waveform but in quantum correlations between field fluctuations, revealed by a pair-chirality pseudoscalar and arising from reference-free coherence between mirror-related processes.",
+      "zh": "本文提出一种“隐藏手性”的亮量子光：其手性不体现在平均场、一次偏振或光子手性中，而是仅由场涨落之间的量子相关性携带，并通过量子光学的成对手性赝标来见证其隐藏手性，其机理来自对镜像相关过程的无参考相干性。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50334",
+    "category": "quant-ph",
+    "title": "Brightness and purity optimization in resonantly driven neutral-exciton sources",
+    "abstract": "Resonant excitation of a neutral quantum dot creates a coherent superposition of its fine-structure-split bright excitons, delaying pump-orthogonal fluorescence relative to the excitation pulse. Here, we use a number-resolved master-equation model to identify the operating window in which this polarization dynamics preserves brightness while suppressing multiphoton emission caused by re-excitation, and to compare neutral and charged excitons using equivalent optical resources. The useful regime requires a pulse broad enough to excite both bright-exciton transitions coherently and fine-structure evolution fast enough to rotate the exciton into the collection polarization before radiative decay. A comparison of pulse shapes and durations identifies an approximately 10 ps Gaussian as the lowest-excitation choice meeting the brightness and purity targets for a lifetime-limited approximately 0.8 ns emitter. Relative to the one-half attenuation resulting from cross-polarised collection, this FSS-assisted selection preserves essentially the same single-photon output while suppressing the multiphoton probability by more than two orders of magnitude. A passive four-detector BB84 calculation shows that this improvement reduces both potentially insecure multiphoton emissions and events with no unique detector outcome. At 30 dB downstream loss, the filtered neutral-exciton source provides over an order of magnitude more potentially usable BB84 events than an equal-field trion. These results establish quantitative design rules for optimizing the brightness and multiphoton purity of FSS-filtered neutral-exciton sources, complementing the higher Hong-Ou-Mandel indistinguishability already demonstrated for this platform.",
+    "url": "https://arxiv.org/abs/2612.50334",
+    "authors": [
+      {
+        "name": "Rayah H. Alhandhal"
+      },
+      {
+        "name": "Adetunmise C. Dada"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Mesoscale and Nanoscale Physics (cond-mat.mes-hall); Optics (physics.optics)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "single-photon",
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Rayah H. Alhandhal"
+      },
+      {
+        "name": "Adetunmise C. Dada"
+      }
+    ],
+    "summaries": {
+      "en": "The paper uses a number-resolved master-equation model to determine pulse and fine-structure-splitting timing conditions that optimize resonantly driven neutral-exciton sources for near-maximal single-photon brightness while suppressing re-excitation-driven multiphoton emission, showing that an ~10 ps Gaussian pulse enables >2 orders-of-magnitude reduction in multiphotons and yields substantially more usable BB84 events than an equal-field trion under 30 dB loss.",
+      "zh": "本文用带数分辨的主方程模型，确定共振驱动的中性激子源在亮度保持与抑制因再激发引起的多光子发射之间的最佳脉冲与精细结构演化时间条件，结果表明约10 ps 的高斯脉冲可将多光子概率降低超过两个数量级，并在30 dB下的BB84计算中相较等场三阴离子（trion）产生更多可用事件。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50469",
+    "category": "quant-ph",
+    "title": "Parallel Electrical Programming of N Qubits in the Time of One",
+    "abstract": "We show numerically how a single optical pulse can implement independently chosen gates on $N$ stationary qubits. For equal gate durations, this reduces illumination time $N$-fold relative to sequential addressing. Two static voltages per site tune quantum oscillators in the coatings of paired silver helices. Fano interference shifts minima in the local density of optical states and controls the amplitudes and phases of two shared optical tones at each spin. In a calibrated model of eight spins $5.70~\\mu\\mathrm{m}$ apart, one resonant $2~\\mu\\mathrm{s}$ pulse implements all 256 assignments of Hadamard and $T$ gates with a minimum single-spin average gate fidelity of $99.15\\%$. At $171~\\mu\\mathrm{m}$ spacing, four applications of a second $2~\\mu\\mathrm{s}$ waveform yield a minimum local fidelity of $99.10\\%$ over all $2^{32}$ four-layer programs. A shared resonator could mediate entangling gates between selected spins.",
+    "url": "https://arxiv.org/abs/2612.50469",
+    "authors": [
+      {
+        "name": "Ramazan Şahin"
+      },
+      {
+        "name": "Ahmet Çiçek"
+      },
+      {
+        "name": "Zafer Artvin"
+      },
+      {
+        "name": "Alpan Bek"
+      },
+      {
+        "name": "Rasim Volga Ovalı"
+      },
+      {
+        "name": "Mehmet Emre Taşgın"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 6,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "entangling gate",
+        "gate fidelity"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Ramazan Şahin"
+      },
+      {
+        "name": "Ahmet Çiçek"
+      },
+      {
+        "name": "Zafer Artvin"
+      },
+      {
+        "name": "Alpan Bek"
+      },
+      {
+        "name": "Rasim Volga Ovalı"
+      },
+      {
+        "name": "Mehmet Emre Taşgın"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents a numerical scheme where one optical pulse and two static per-site voltages independently set desired Hadamard/T gate assignments on N stationary qubits, achieving up to 99.",
+      "zh": "论文提出一种数值方案：通过单个光脉冲并结合每个位置两路静态电压，可在N个静止量子比特上独立实现指定的Hadamard/T门配置，在8个量子比特相距5."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50492",
+    "category": "quant-ph",
+    "title": "Linear Quantum Memory for Low-Weight Pauli Estimation",
+    "abstract": "To estimate all $M = 3^w \\binom{n}{w}$ weight-$w$ Pauli expectations of an $n$-qubit state to error $\\epsilon$, classical shadows use $\\Theta(3^w \\ln M / \\epsilon^2)$ copies with zero memory, whereas Bell sampling uses $O(\\ln M / \\epsilon^4)$ copies with a full $n$-qubit memory. Between these extremes, the memory threshold for $w = O(\\ln n)$ has remained open. We introduce partial Bell sampling, a two-copy reset protocol with $k$ memory qubits that stores a random $k$-qubit subset of one copy for Bell measurement against the next and measures the remaining qubits of both copies in the same random local basis. Matching these local bases yields $O(3^w \\ln M / (G(k)\\epsilon^4))$ copies with $G(k) \\approx (1 + 2k/n)^w$, giving constant-factor savings at $k = \\Theta((n/w)\\ln(1/\\epsilon))$ and polynomial savings at $k = \\Theta(n)$. In the two-copy reset model, we prove a noisy Hausdorff-Young inequality, $\\mathbb{E}_\\Sigma |\\langle T, \\Sigma T \\Sigma \\rangle_n|^2 \\le \\|T\\|_{p(q)}^4$, yielding a matching lower bound $\\Omega(3^w \\min\\{\\epsilon^{-2}, \\epsilon^{-4} G(k)^{-1}\\})$ and settling two-copy reset complexity up to $\\ln M$. For indefinitely persistent memory with arbitrary adaptive instruments and unlimited classical storage, prior resolvent bounds stall at a Gram wall $2^k \\approx \\binom{n}{w}$. We bypass this wall via an undamped midpoint backward potential, a purified Schatten-$L_1$ transfer bound, and a sharp quantum spectral-ball inequality. For $w = \\Theta(\\ln n)$ and fixed or polynomially small $\\epsilon$, every sublinear persistent memory $k = o(n)$ requires at least $3^w n^{-o(1)}/\\epsilon^2$ copies, so polynomial savings require linear memory $k = \\Theta(n)$. We also give explicit constant-factor bounds up to $k \\asymp (n\\ln w)/w^2$ and show via Hamming-ball states that this scale is the limit of single-step linear-profile bounds.",
+    "url": "https://arxiv.org/abs/2612.50492",
+    "authors": [
+      {
+        "name": "Ye Tao"
+      },
+      {
+        "name": "Hong Shen"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum memory"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Ye Tao"
+      },
+      {
+        "name": "Hong Shen"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces partial Bell sampling, a two-copy reset protocol with k-qubit partial memory, to estimate all weight-w Pauli expectations with a copy complexity interpolating between classical shadows and full-memory Bell sampling while proving matching upper and lower bounds and showing that, with indefinitely persistent sublinear memory, only constant or no polynomial savings are possible for w=Θ(ln n), requiring linear memory for polynomial improvement.",
+      "zh": "本文提出一种带有 k 量子比特部分记忆的两拷贝重置型“部分贝尔采样”方案，用以估计所有权重 w 的 Pauli 期望，其拷贝复杂度在零记忆的经典影子与全 n 比特记忆的贝尔采样之间实现连续折中，并通过噪声不等式给出相匹配的上下界，同时证明当 w=Θ(ln n) 且记忆可无限保持但为亚线性时只能获得常数因子而难以获得多项式级节省，因而要获得多项式改进必须使用线性量的记忆。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50502",
+    "category": "quant-ph",
+    "title": "Vertical Excitation Energies of Point Defects by Spin-Adapted Time-Dependent Density Functional Theory",
+    "abstract": "Optically addressable point defects in wide-band-gap solids are promising spin qubits whose optical cycles involve low-lying excited states of well-defined spin and symmetry. Spin-adapted open-shell time-dependent density functional theory (X-TDDFT) delivers such states for atoms and molecules, but it has not been extended to localized excitations in periodic solids. We extend the spin-adapted Tamm-Dancoff approximation, X(SF)-TDA, to $\\Gamma$-point periodic supercells, with the spin-adaptation corrections implemented under periodic boundary conditions together with the multicollinear exchange-correlation kernel in the spin-flip sector. The correction enforces the target total-spin symmetry while retaining the Tamm-Dancoff structure, requires no additional treatment of the Coulomb divergence, and avoids embedded active spaces and cluster termination. We compute vertical excitation energies for $\\mathrm{NV}^{-}$ and $\\mathrm{SiV}^{0}$ in diamond, the neutral $kk$ divacancy and $\\mathrm{Cr}^{4+}$ in 4H-SiC, and $\\mathrm{Fe}_{\\mathrm{Al}}$ in AlN, extrapolating to the dilute limit where needed. Spin adaptation lowers the lowest singlet excitation energies of several defects and improves agreement with experiment or many-body references in selected cases, while leaving the triplet and higher-spin energies nearly unchanged; the effect depends on the functional, the defect, and the state and can also worsen agreement. By providing spin-adapted excited states in periodic supercells, the method offers a starting point for studies of excited-state relaxation, spin-orbit coupling, intersystem crossing, and nonadiabatic dynamics relevant to defect-based quantum technologies.",
+    "url": "https://arxiv.org/abs/2612.50502",
+    "authors": [
+      {
+        "name": "Longfei Chang"
+      },
+      {
+        "name": "Wei-Hai Fang"
+      },
+      {
+        "name": "Zhendong Li"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "point defect",
+        "siv",
+        "spin qubit"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Longfei Chang"
+      },
+      {
+        "name": "Wei-Hai Fang"
+      },
+      {
+        "name": "Zhendong Li"
+      }
+    ],
+    "summaries": {
+      "en": "The paper extends spin-adapted open-shell time-dependent DFT (X(SF)-TDA) to Γ-point periodic supercells to compute spin- and symmetry-resolved vertical excitation energies of point defects in wide-band-gap solids, using symmetry-enforcing spin-adaptation corrections that avoid extra Coulomb treatments or cluster embeddings, and tests it on defects in diamond, 4H-SiC, and AlN where spin adaptation can lower certain singlet excitation energies and improve (or sometimes worsen) agreement with experiments or many-body references while leaving triplet/higher-spin states largely unchanged, enabling further quantum-technology studies of defect excited-state dynamics.",
+      "zh": "论文将自旋适应的开壳时间相关密度泛函理论（X(SF)-TDA）扩展到Γ点周期超胞中，用于计算宽带隙固体里点缺陷的自旋与对称性分辨垂直激发能，并通过在周期边界条件下实现对称性约束的自旋适应修正来保持Tamm–Dancoff结构、无需额外处理库仑发散、也避免嵌入主动空间与截断簇，同时在金刚石、4H-SiC和AlN中的多种缺陷（如NV⁻、SiV⁰、kk中性双空位与Cr⁴⁺、AlN中的Fe_Al）上进行计算；结果表明自旋适应会降低若干缺陷的最低单重态激发能并在部分情形改善与实验或多体参考的符合度，而三重态和更高自旋能量变化不大且效果依赖于泛函、缺陷与具体态，因而为缺陷基量子技术中激发态弛豫、自旋-轨道耦合、系间窜越与非阿迪亚巴的动力学研究提供起点。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50695",
+    "category": "quant-ph",
+    "title": "Measurement Hierarchies in Maximum-Confidence Discrimination of Symmetric Quantum States",
+    "abstract": "The ability to distinguish quantum states is central to many quantum cryptographic protocols, yet limitations arise when restrictions are placed on the allowed measurements. In this work, we investigate maximum-confidence discrimination of geometrically uniform (GU) quantum states by considering global, separable, and local measurements. For ensembles of two identical copies of pure GU qubit states, we show that the global maximum confidence is always simultaneously attainable for every state by a single one-way LOCC measurement, whereas the minimum inconclusive probability may depend on the measurement class. In particular, the double BB84 ensemble exhibits a strict separation between global and separable measurements in maximum-confidence discrimination, demonstrating nonlocality without entanglement (NLWE), despite the absence of NLWE in minimum-error discrimination of the same ensemble. We further show that two rounds of classical communication are sufficient to attain the separable optimum, which cannot be achieved by one-way communication. For general two-copy geometrically uniform ensembles of pure qubit states, we relate the minimum inconclusive probability of separable measurements to the concurrence of the globally optimal measurement operators, deriving analytical bounds on the minimum inconclusive probabilities attainable by separable and one-way LOCC measurements. Our results demonstrate that the emergence of NLWE and the hierarchy of quantum measurements depend on the figure of merit in quantum state discrimination.",
+    "url": "https://arxiv.org/abs/2612.50695",
+    "authors": [
+      {
+        "name": "Anna Honeycutt"
+      },
+      {
+        "name": "Hanwool Lee"
+      },
+      {
+        "name": "Eric Chitambar"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Anna Honeycutt"
+      },
+      {
+        "name": "Hanwool Lee"
+      },
+      {
+        "name": "Eric Chitambar"
+      }
+    ],
+    "summaries": {
+      "en": "The paper analyzes maximum-confidence discrimination of geometrically uniform quantum-state ensembles under global, separable, and LOCC measurement restrictions, showing cases like double-BB84 where maximum-confidence exhibits a strict nonlocality-without-entanglement hierarchy distinct from minimum-error, and deriving analytical bounds for two-copy qubit ensembles linking separable inconclusive probabilities to the concurrence of optimal global operators.",
+      "zh": "论文研究在全局、可分及LOCC受限测量下，对几何均匀（GU）量子态集合进行最大置信度判别，证明例如双BB84在最大置信度下出现严格的非纠缠非局域（NLWE）测量层级而与最小错误判别不同，并针对两份拷贝的量子比特GU态给出解析界，将可分测量的不可判概率与全局最优测量算符的并发性（concurrence）联系起来。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50751",
+    "category": "quant-ph",
+    "title": "Logarithmic-depth quantum circuits for symmetric functions on a tree",
+    "abstract": "With all-to-all connectivity, unitary circuits can evaluate any symmetric Boolean function exactly in logarithmic depth. On a nearest-neighbor chain or square grid, propagation delays rule out this depth for every nonconstant function. This paper shows that a perfect binary tree retains logarithmic depth with two-qubit gates confined to edges. For $n$ inputs, the Fourier construction achieves depth $O(\\log n)$ and size $O(n)$ with $m=\\lceil\\log_2(n+1)\\rceil$ clean ancillas and exact controlled phases. It borrows additional qubits within total width $O(n)$. Local counters add group weights to borrowed registers. Fourier conjugation turns the inverse of a broadcast addition into a tree sum that recovers the total weight from the changes in these registers. Including routing and uncomputation, the circuit attains asymptotically optimal depth and size for every nonconstant function. With Clifford+T alone, the segmented sum retains linear size and the same clean space at depth $O(\\log n\\log\\log n)$. The block method achieves logarithmic depth and linear size with more clean ancillas.",
+    "url": "https://arxiv.org/abs/2612.50751",
+    "authors": [
+      {
+        "name": "Chengzhuo Xu"
+      },
+      {
+        "name": "Xiao Chen"
+      },
+      {
+        "name": "Zhihao Liu"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "two-qubit gate"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Chengzhuo Xu"
+      },
+      {
+        "name": "Xiao Chen"
+      },
+      {
+        "name": "Zhihao Liu"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents logarithmic-depth, near-optimal quantum circuits on a perfect binary tree using only edge-confined two-qubit gates to exactly evaluate any nonconstant symmetric Boolean function, with linear size via Fourier-based constructions plus local counter/routing and uncomputation, and analyzes the Clifford+T and block-method tradeoffs in depth and clean ancilla requirements.",
+      "zh": "本文在完美二叉树上提出一种使用仅限于边的两比特门、深度为对数并且规模为线性的量子电路方案，以精确计算任意非恒定对称布尔函数；该方案通过傅里叶构造结合局部计数器、路由与反计算实现渐近最优深度/规模，并进一步给出在Clifford+T与分块方法下深度与纯辅助比特需求的权衡结果。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50799",
+    "category": "quant-ph",
+    "title": "AtomLossFEED: decoding delayed erasures with an effective energy",
+    "abstract": "Atom loss is a leading source of errors in neutral-atom quantum computers. In many experiments, it constitutes a delayed erasure: the lost atoms are identified only at readout, and the loss times remain unknown. To find the most probable logical class, the decoder then has to sum over the loss times in addition to the fault configurations. Here we treat the loss times in the spirit of the Born-Oppenheimer approximation: we sum over them at each fixed fault configuration, which yields an effective energy for the faults. In terms of the effective energy, the decoding problem retains the form it has without loss, namely the search for the logical class of lowest free energy. We therefore introduce the AtomLossFEED decoder, which extends the free energy estimator for decoding (FEED) to atom loss and evaluates the effective energy by belief propagation over the loss times. As a post-processor, it can be combined with any decoder that returns fault configurations. On the $[[144,12,12]]$ bivariate bicycle code under circuit-level noise with loss and Pauli errors in equal parts, AtomLossFEED achieves a logical error rate $3.6$ to $5.6$ times lower than reported for BLT-8, a recent latency-limited decoder that combines a neural network with belief propagation, at physical error rates from $0.2\\%$ to $0.6\\%$. On surface codes, AtomLossFEED matches the reported accuracy of most-likely-error decoding by integer programming.",
+    "url": "https://arxiv.org/abs/2612.50799",
+    "authors": [
+      {
+        "name": "Mingxin He"
+      },
+      {
+        "name": "Yingfei Gu"
+      },
+      {
+        "name": "Chao Xu"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "neutral-atom quantum"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Mingxin He"
+      },
+      {
+        "name": "Yingfei Gu"
+      },
+      {
+        "name": "Chao Xu"
+      }
+    ],
+    "summaries": {
+      "en": "The paper introduces AtomLossFEED, a decoder for neutral-atom quantum error correction that handles delayed atom erasures by summing over unknown loss times to obtain an effective fault energy, enabling free-energy-based belief propagation and yielding substantially lower logical error rates than prior work on a bicycle code and matching integer-programming performance on surface codes.",
+      "zh": "本文提出AtomLossFEED解码器，用于中性原子量子误差校正中的延迟擦除：通过在每个故障配置下对未知原子丢失时间求和来获得故障的等效能量，从而用基于自由能的置信传播完成解码，并在自行车码上取得比以往方法更低的逻辑错误率、在面码上与整数规划的最可能误差解码精度相当。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50810",
+    "category": "quant-ph",
+    "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
+    "abstract": "An ablation is only as good as its control. The entangling gates of a variational quantum model are usually credited by comparing the full circuit with one whose parameters are all zero, which also removes the trainable single-qubit rotations. We train one 145-qubit circuit jointly on 18 supervised tasks from public datasets and compare it with a control that freezes only the 312 entangling angles. The circuit uses 156 native couplings of an IBM Heron r2 layout and two entangling layers, needs no SWAP gates, and is exactly simulable because each $\\langle Z_q\\rangle$ depends on at most 7 qubits. Against this control the entangling gates are worth +0.0108 in mean test score (14 of 18 tasks, sign test $P=0.031$), but the seed-level 95% interval (-0.026, +0.047) includes zero, so this is preliminary evidence from three seeds, not an established effect. Two earlier findings reverse: the correlation between entanglement entropy and per-task gain falls from $\\rho=0.858$ to $0.265$ ($P=0.287$), and the entangling gates add no fitting capacity, the control fitting the training splits better (0.829 vs 0.816) but generalising worse (0.719 vs 0.730). We prove that the two controls realise the same class of prediction functions. There is no quantum advantage: random forests reach 0.7600 and gradient boosting 0.7542 against 0.7296. Mean ROC-AUC over the 10 two-class tasks is 0.819, yet mean recall at the 0.5 threshold is only 0.579. All learning results are exact simulations; on ibm_fez the trained circuits reproduce 130,500 exact expectation values with correlation 0.977, at a mean score of 0.763 after readout correction against 0.773 exactly. We do not establish that 145 qubits help, that joint training beats independent training, or that per-task scores survive leakage-resistant re-splitting.",
+    "url": "https://arxiv.org/abs/2612.50810",
+    "authors": [
+      {
+        "name": "Hussain Billah"
+      },
+      {
+        "name": "Md Murad Hossain Sarker"
+      },
+      {
+        "name": "Nasrullah Masud"
+      },
+      {
+        "name": "Mahmudul Hasan"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 4,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "entangling gate"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Hussain Billah"
+      },
+      {
+        "name": "Md Murad Hossain Sarker"
+      },
+      {
+        "name": "Nasrullah Masud"
+      },
+      {
+        "name": "Mahmudul Hasan"
+      }
+    ],
+    "summaries": {
+      "en": "The paper uses controlled ablations on a joint 145-qubit, exactly simulable variational quantum machine learning circuit to test whether entangling gates provide real benefit, finding only preliminary, statistically inconclusive improvements and no quantum advantage over classical models.",
+      "zh": "该论文通过在一个可精确模拟的联合145量子比特变分量子机器学习电路上进行受控消融，检验纠缠门是否真正带来收益，结果显示改进仅属初步且统计不确定，并未观察到相对经典模型的量子优势。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50839",
+    "category": "quant-ph",
+    "title": "Uniform stability of self-correcting quantum memories",
+    "abstract": "A self-correcting quantum memory is an error-correcting code that passively protects encoded quantum information when coupled to a thermal bath. We show that three such code families, namely the 4D toric code, a class of linearly confined qLDPC codes (including expander hypergraph-product codes and asymptotically good qLDPC codes), and the 3D memory of Balasubramanian, Davydova, and Lin, retain their exponentially long memory times under all sufficiently small perturbations, even those coupling arbitrarily many qubits at arbitrary distances. Our results apply to two types of thermal dynamics: a class of volume-quasilocal Lindblad dynamics, and the exact non-commutative Gibbs sampler of Chen, Kastoryano, and Gilyén. In both cases, the stability bounds hold uniformly down to zero temperature, with all constants independent of the system size, temperature, and perturbation strength. At equilibrium, we further show that the perturbed Gibbs state remains locally indistinguishable from every thermally encoded state, and that its logical and syndrome degrees of freedom remain approximately decoupled. These results demonstrate the robustness of passive quantum information storage beyond exactly solvable Hamiltonians, and provide further evidence that self-correcting quantum memories constitute stable finite-temperature phases of quantum matter.",
+    "url": "https://arxiv.org/abs/2612.50839",
+    "authors": [
+      {
+        "name": "Arthur S. Morris"
+      },
+      {
+        "name": "Daniel Malz"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph) ; Statistical Mechanics (cond-mat.stat-mech); Mathematical Physics (math-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum memory",
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Arthur S. Morris"
+      },
+      {
+        "name": "Daniel Malz"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proves that three families of self-correcting quantum memory codes—the 4D toric code, certain linearly confined qLDPC codes, and a 3D model of Balasubramanian–Davydova–Lin—exhibit exponentially long memory times uniformly under sufficiently small, arbitrarily nonlocal perturbations, for both volume-quasilocal Lindblad and exact noncommutative Gibbs-sampler thermal dynamics even down to zero temperature, with system-size- and temperature-independent bounds and equilibrium properties showing local indistinguishability and approximate decoupling of logical and syndrome sectors from thermally encoded states.",
+      "zh": "本文证明，三类自纠错量子存储码（4维托里克码、特定线性受限 qLDPC 码族以及 Balasubramanian–Davydova–Lin 的3维模型）在足够小的扰动下即使扰动可任意远程耦合任意多比特，仍能在体积准局域 Lindblad 动力学与精确非交换 Gibbs 采样热力学下保持一致的指数级长存储时间，并且在下至零温时仍成立且界的常数与系统规模、温度和扰动强度无关；在平衡态还进一步表明，扰动后的 Gibbs 态在局域层面与任意热编码态不可区分，且逻辑与综合度自由度近似解耦，从而表明自纠错量子信息的被动存储超越恰可解哈密顿量具有稳健性，并支持其作为稳定有限温量子物态相的观点。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50858",
+    "category": "quant-ph",
+    "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+    "abstract": "Machine learning has attracted considerable interest as a potential application of quantum computing. However, training variational quantum models remains challenging and often computationally expensive. Here, we introduce quantum jump learning (QJL), a gradient-free framework for quantum machine learning with provable guarantees. For a fixed data encoding, QJL iteratively updates the quantum state through a local trace-preserving channel without requiring circuit optimization or postselection. We prove exponential convergence of the averaged dynamics, relate the prediction risk of the stationary state to the spectrum of the data Hamiltonian, and derive a uniform generalization bound. We further introduce a gradient-free search that adjusts the encoding schemes by comparing predictions across separate QJL runs without differentiating through the quantum evolution. Numerical simulations and experiments on a superconducting quantum processor demonstrate competitive performance on MNIST, Fashion-MNIST, and CIFAR-10 classification tasks. QJL combines rigorous theoretical guarantees with efficient experimental implementation, opening a path toward efficient, gradient-free quantum machine learning.",
+    "url": "https://arxiv.org/abs/2612.50858",
+    "authors": [
+      {
+        "name": "Muchun Yang"
+      },
+      {
+        "name": "Xi Huang"
+      },
+      {
+        "name": "Di Luo"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 3,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Muchun Yang"
+      },
+      {
+        "name": "Xi Huang"
+      },
+      {
+        "name": "Di Luo"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes quantum jump learning (QJL), a gradient-free quantum machine learning framework that updates quantum states via trace-preserving local channels, provides exponential convergence and generalization-risk guarantees linked to the data Hamiltonian spectrum, and demonstrates competitive MNIST/Fashion-MNIST/CIFAR-10 performance through simulations and superconducting-processor experiments.",
+      "zh": "本文提出量子跳跃学习（QJL），一种无需梯度的量子机器学习方法，通过局部迹保持量子通道迭代更新量子态；作者给出了平均动力学的指数收敛性以及与数据哈密顿量谱相关的预测风险与统一的泛化界，并通过数值模拟与超导量子处理器在MNIST、Fashion-MNIST和CIFAR-10分类任务上实现了具有竞争力的效果。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50877",
+    "category": "quant-ph",
+    "title": "Fast multi-qubit gates compilation via global interactions",
+    "abstract": "Some quantum computing platforms natively support interactions between more than two qubits. Compilation strategies can exploit this capability to achieve more shallow and faster circuits, important criteria that themselves mitigate relevant noise sources in NISQ devices. In this work, we use parametrized quantum circuits in a system with fixed multi-qubit Ising-type interactions to synthesize multi-controlled quantum gates with short execution time. This offers an advantage in terms of the number of optimization parameters with respect to well-known optimal control algorithms such as gradient ascent pulse engineering (GRAPE), while including the gate duration as one of the objectives. We benchmark our results via numerical experiments and detailed comparison with known quantum speed limit results. In a case study using a noise model from trapped-ion computing with Magnetic Gradient-Induced Coupling (MAGIC), we show three- to sevenfold speedups with respect to standard decomposition in terms of CNOT and local gates and two- to threefold speedups with respect to decompositions in terms of generic two-qubit controlled unitaries, as well as the corresponding gains in gate fidelity.",
+    "url": "https://arxiv.org/abs/2612.50877",
+    "authors": [
+      {
+        "name": "Edison Argüello"
+      },
+      {
+        "name": "Alessio Belenchia"
+      },
+      {
+        "name": "Benjamin Desef"
+      },
+      {
+        "name": "Sabine Wölk"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 4,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "gate fidelity",
+        "quantum gate",
+        "quantum gates"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Edison Argüello"
+      },
+      {
+        "name": "Alessio Belenchia"
+      },
+      {
+        "name": "Benjamin Desef"
+      },
+      {
+        "name": "Sabine Wölk"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents a method to compile multi-controlled quantum gates using parametrized circuits on hardware with fixed multi-qubit Ising-type interactions, enabling shorter, faster execution with fewer optimization parameters than GRAPE and achieving validated speedups and improved fidelity in numerical benchmarks and a trapped-ion (MAGIC) noise-model case study.",
+      "zh": "本文提出一种在具有固定多量子比特伊辛型相互作用的硬件上，利用参数化量子电路来编译多重受控门的方法，从而以更少的优化参数（相对GRAPE）实现更短更快的门执行，并通过数值基准与受困离子（MAGIC）噪声模型案例研究验证了相对于常规CNOT与局部门分解及通用双量子比特受控幺数学分解的多倍速度提升和门保真度增益。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50897",
+    "category": "quant-ph",
+    "title": "Quantum Memory for Learning to Decode a Qubit",
+    "abstract": "How much quantum memory is needed to learn a qubit decoder? We allow joint training on $n$ pairs and unlimited classical storage. For Haar encodings with accessible and erased dimensions $d,e$, the optimal mean entanglement fidelity is $(n+de/2)/(n+2de)+o(1)$ uniformly in $n$ as $d/e\\to\\infty$ if the receiver keeps $o(e^2\\log_2(d/e))$ qubits. The same curve holds in the worst case for reversible subsystem codes. At fixed fidelity $1/4<f<1$, the memory needed to save a fixed fraction of pairs suffices, up to constants, to cut the sample cost from order $de$ to order $e^2$.",
+    "url": "https://arxiv.org/abs/2612.50897",
+    "authors": [
+      {
+        "name": "Zhe-fei Yu"
+      },
+      {
+        "name": "Peng-Xiang Hao"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "quantum memory"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Zhe-fei Yu"
+      },
+      {
+        "name": "Peng-Xiang Hao"
+      }
+    ],
+    "summaries": {
+      "en": "The paper determines how much quantum memory is required to learn a qubit decoder, showing that with joint training on n qubit pairs and unlimited classical storage, the optimal mean entanglement fidelity for Haar-encoded accessible/erased dimensions d,e is (n+de/2)/(n+2de)+o(1) when the receiver stores only o(e^2 log_2(d/e)) qubits, with similar results for worst-case reversible subsystem codes and a reduction in sample cost from order de to order e^2 at fixed nontrivial fidelity.",
+      "zh": "论文刻画了学习量子比特解码器所需的量子记忆量，证明在对 n 对量子比特对进行联合训练且经典存储无限的条件下，对于哈阿编码的可访问/擦除维度 d,e，其最优平均纠缠保真度为 (n+de/2)/(n+2de)+o(1)，当接收端只需保存 o(e^2 log_2(d/e)) 个量子比特时；在最坏情况下的可逆子系统码也得到类似曲线，并且在固定的非平凡保真度 1/4<f<1 下，为保存固定比例的样本所需的量子记忆足以把样本成本从 de 的量级降低到 e^2 的量级。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.51129",
+    "category": "quant-ph",
+    "title": "Optimal fermionic overlap estimation without classical shadows",
+    "abstract": "Many quantum algorithms for chemistry and materials need only the overlaps of a trial state, prepared on a quantum computer, with many classically known Slater determinants, often chosen only after the experiment. Most approaches to overlap estimation rely on some classical shadow variant. We introduce \\textit{Equinox}, a protocol that computes these overlaps from a single measurement setting where each qubit is measured in the equatorial plane of its Bloch sphere, thus requiring no entangling gates. Each shot yields an unbiased estimator of all overlaps, computed classically through one Pfaffian. Equinox offers four advantages over shadow-based approaches: (i) entangling-gate-free measurement, versus $O(n^2)$ gates for standard fermionic shadows; (ii) optimal-on-average estimator variance that does not grow with system size; (iii) orders-of-magnitude faster, numerically stable classical post-processing, with faster quantum hardware execution; and (iv) no ancilla needed even for odd particle numbers. In exact benchmarks at half filling on $8$ to $48$ qubits, matchgate and orbital-rotation shadows require $2$ to $18$ times more shots than Equinox. We test the protocol on a superconducting device with no noise mitigation. For a $20$-qubit H$_{10}$ trial state, Equinox recovers the noiseless quantum-classical auxiliary-field quantum Monte Carlo (QC-AFQMC) and tailored coupled-cluster energies within statistical error, whereas matchgate shadows with the same number of shots cannot resolve even the largest overlaps. For a stretched $24$-qubit H$_{12}$ chain, Equinox resolves overlaps in circuits of up to $415$ two-qubit gates, and QC-AFQMC converges to $0.9\\pm2.9$ mHa below the active-space density matrix renormalisation group energy.",
+    "url": "https://arxiv.org/abs/2612.51129",
+    "authors": [
+      {
+        "name": "Aaron Fitzpatrick"
+      },
+      {
+        "name": "Gerardo Adesso"
+      },
+      {
+        "name": "Aaron Miller"
+      },
+      {
+        "name": "Guillermo García-Pérez"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 4,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "entangling gate",
+        "two-qubit gate"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Aaron Fitzpatrick"
+      },
+      {
+        "name": "Gerardo Adesso"
+      },
+      {
+        "name": "Aaron Miller"
+      },
+      {
+        "name": "Guillermo García-Pérez"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents Equinox, a shadow-free, entangling-gate-free protocol that estimates overlaps between a measured trial state and many known Slater determinants from a single equatorial-basis measurement setting with an unbiased estimator computed via one Pfaffian, achieving lower variance and far better shot efficiency than shadow-based methods and demonstrating experimentally that it can recover QC-AFQMC and coupled-cluster energies and resolve overlaps in large systems without noise mitigation.",
+      "zh": "本文提出Equinox，这是一种无需经典影像且不需要纠缠门的协议，通过对每个量子比特在Bloch球赤道平面进行单一测量设置即可从试探态估计其与大量已知Slater行列式之间的重叠，其无偏估计由一个Pfaffian完成；相较于基于影像的方法，Equinox在方差、所需镜头数与经典后处理速度与稳定性方面显著更优，并在无噪声缓解的超导实验中验证其能在较大体系中恢复QC-AFQMC与耦合簇能量并分辨重叠。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.51159",
+    "category": "quant-ph",
+    "title": "Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion",
+    "abstract": "Noise-induced coherences (NICs) represent departures from classical kinetics between energy eigenstates, but it remains unclear when they represent nonclassical molecular motion. We address this question through a combined vibronic and phase-space analysis of the two-state, two-mode (2S2M) model of retinal photoisomerization, considering both impulsive Franck--Condon excitation and continuous excitation by incoherent light. A partial Wigner analysis shows that neither of these exciting fields, nor the phonon bath, directly generates electronic coherence, which instead develops through the diabatic coupling. We test this picture by comparing secular and nonsecular Bloch--Redfield (BR) master equations with the mapping approach to surface hopping (MASH), which propagates the nuclei along classical trajectories. Discarding NICs through the secular approximation imposes classical kinetics but unphysically delocalizes the density in coordinate space. Retaining them instead yields early-time densities and quantum yields that closely match MASH, as corroborated by a distance metric between vibronic density operators. The BR nuclear Wigner functions develop regions of negative weight with or without the secular approximation, which MASH does not reproduce, demonstrating that excitation by noise can create and potentially exploit nonclassical states. NICs therefore bring the BR dynamics closer to the semiclassical MASH description, while the nonclassicality of the nuclear state is a separate property. Coherence in the energy eigenbasis should thus not necessarily be equated with quantum behavior, nor its removal with the classical limit of nuclear degrees of freedom.",
+    "url": "https://arxiv.org/abs/2612.51159",
+    "authors": [
+      {
+        "name": "Farhan T. Chowdhury"
+      },
+      {
+        "name": "Amro Dodin"
+      }
+    ],
+    "subjects": "Quantum Physics (quant-ph)",
+    "author_count": 2,
+    "topics": [
+      "Quantum Optics & Quantum Computing"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "siv"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Farhan T. Chowdhury"
+      },
+      {
+        "name": "Amro Dodin"
+      }
+    ],
+    "summaries": {
+      "en": "The paper shows in a retinal 2S2M vibronic model that excitation does not directly create electronic coherence, which instead arises via diabatic coupling, and that retaining noise-induced coherences in Bloch–Redfield theory yields early-time densities and quantum yields closer to semiclassical MASH while negativity in nuclear Wigner functions indicates genuine nonclassicality unrelated to mere electronic-basis coherence.",
+      "zh": "本文在视紫红质2S2M振动态模型中表明：外界激发并不直接产生电子相干，相干主要通过二代态耦合作用生成；在Bloch–Redfield动力学中保留噪声诱导相干可使早期密度与量子产率更接近半经典的MASH结果，而核态Wigner函数的负权重即使在有无平尺度近似时仍存在，说明非经典性与能量本征基中的相干并不等同，从而强调“相干不必然代表量子行为、去相干也不必然等价于核自由度的经典化”。"
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50260",
+    "category": "physics.atom-ph",
+    "title": "Nuclear recoil corrections of order $α^7\\,m^2/M$ to energy levels of hydrogenic systems",
+    "abstract": "We report a complete calculation of the nuclear recoil corrections of orders $(Z\\,\\alpha)^7\\,m^2/M$, $\\alpha\\,(Z\\,\\alpha)^6\\,m^2/M$, and $\\alpha^2\\,(Z\\,\\alpha)^5\\,m^2/M$ to the energy levels of hydrogenic systems. These calculations lead to significantly improved theoretical predictions for hydrogen and muonium. As a consequence, we determine a more accurate value of the Rydberg constant, $c\\,R_\\infty = 3\\,289\\,841\\,960\\,244.6(1.2)$~kHz, which is $1.5\\,\\sigma$ lower and $3$ times more accurate than the CODATA 2022 value. We also reduce the theoretical uncertainty of the muonium $1S$--$2S$ transition frequency to about $0.4$~kHz, which corresponds to a relative uncertainty of $1.6\\times10^{-13}$ of this frequency and of $3.4\\times10^{-11}$ of the muon-to-electron mass ratio. This result, in comparison with the planned measurements of the muonium $1S$--$2S$ transition and of the ground-state hyperfine splitting, will provide one of the most sensitive tests of bound-state QED and the most accurate determination of the muon mass.",
+    "url": "https://arxiv.org/abs/2612.50260",
+    "authors": [
+      {
+        "name": "Andrzej Maroń"
+      },
+      {
+        "name": "Krzysztof Pachucki"
+      }
+    ],
+    "subjects": "Atomic Physics (physics.atom-ph)",
+    "author_count": 2,
+    "topics": [
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "AMO Physics": [
+        "rydberg"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Andrzej Maroń"
+      },
+      {
+        "name": "Krzysztof Pachucki"
+      }
+    ],
+    "summaries": {
+      "en": "The paper presents a complete calculation of nuclear recoil energy corrections of orders (Zα)^7 m^2/M, α(Zα)^6 m^2/M, and α^2(Zα)^5 m^2/M for hydrogenic systems, yielding improved predictions for hydrogen and muonium, a revised Rydberg constant value, and a substantially reduced uncertainty for the muonium 1S–2S transition to enable highly sensitive QED and muon-mass tests.",
+      "zh": "本文对氢样体系中核反冲能级修正进行了完整计算，给出了 (Zα)^7 m^2/M、α(Zα)^6 m^2/M 和 α^2(Zα)^5 m^2/M 量级的贡献，从而显著提升氢与正缪子的理论预测精度，得到更准确的里德伯常数，并将正缪子 1S–2S 跃迁的理论不确定度降至约 0."
+    },
+    "summary_source": "openai"
+  },
+  {
+    "id": "2612.50999",
+    "category": "physics.atom-ph",
+    "title": "An atomic quantum processing architecture with streamed ancilla arrays",
+    "abstract": "A distinct feature of neutral atom arrays is the decoupling of the motion of the atoms from the quantum operations that utilize their internal states. Combined with the highly parallelizable nature of such operations for transversal quantum logic, this decoupling enables architectures in which the atoms are moving during operations. We propose and demonstrate the key features of a 'streaming' architecture in which ancilla qubits move past stationary data qubits at constant velocity. With atoms moving at 0.55 m/s, we demonstrate Doppler-enabled local control, two-qubit gates with fidelity of $\\gtrsim97$%, the creation of four-atom GHZ states, and two methods for qubit measurement in the streaming architecture. One such method involves the measurement of atoms moving at 0.55 m/s in which the fluorescence stays at a fixed position on the camera via a scanning galvo mirror in the imaging system. Our work sets the stage for streamlined operations in large-scale atomic quantum processors that may reduce complexity and increase the clock rate.",
+    "url": "https://arxiv.org/abs/2612.50999",
+    "authors": [
+      {
+        "name": "Xiye Hu"
+      },
+      {
+        "name": "Lintao Li"
+      },
+      {
+        "name": "Zhubing Jia"
+      },
+      {
+        "name": "Jacob Zheng"
+      },
+      {
+        "name": "Xin Wang"
+      },
+      {
+        "name": "Tian Xue"
+      },
+      {
+        "name": "Aakash"
+      },
+      {
+        "name": "Narisak Hiri-O-Tuppa"
+      },
+      {
+        "name": "Yuhao Dong"
+      },
+      {
+        "name": "Jacob P. Covey"
+      }
+    ],
+    "subjects": "Atomic Physics (physics.atom-ph) ; Quantum Physics (quant-ph)",
+    "author_count": 10,
+    "topics": [
+      "Quantum Optics & Quantum Computing",
+      "AMO Physics"
+    ],
+    "topic_hits": {
+      "Quantum Optics & Quantum Computing": [
+        "two-qubit gate"
+      ],
+      "AMO Physics": [
+        "neutral atom"
+      ]
+    },
+    "featured_authors": [
+      {
+        "name": "Xiye Hu"
+      },
+      {
+        "name": "Lintao Li"
+      },
+      {
+        "name": "Zhubing Jia"
+      },
+      {
+        "name": "Narisak Hiri-O-Tuppa"
+      },
+      {
+        "name": "Yuhao Dong"
+      },
+      {
+        "name": "Jacob P. Covey"
+      }
+    ],
+    "summaries": {
+      "en": "The paper proposes and experimentally demonstrates a neutral-atom “streaming” quantum processing architecture where moving ancilla qubits pass stationary data qubits, enabling Doppler-enabled local control, high-fidelity two-qubit gates (≥97%), generation of four-atom GHZ states, and two qubit-measurement methods with constant-velocity motion at 0.",
+      "zh": "本文提出并实验验证了一种中性原子“流式”量子处理架构：以恒定速度移动的辅助量子比特在操作中从固定的数据量子比特旁通过，从而实现多普勒辅助的局域控制、实现≥97%的高保真两比特门、制备四原子GHZ态，并给出两种支持运动测量的量子比特测量方法（速度0."
+    },
+    "summary_source": "openai"
+  }
+]
